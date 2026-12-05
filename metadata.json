@@ -1,0 +1,6 @@
+{
+  "name": "Maizbhandar Ahmadia Emdadia Madrasah",
+  "description": "Bilingual institutional website and Super Admin CMS platform for Maizbhandar Ahmadia Emdadia Madrasah (মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা), Gamritala, Fatikchhari, Chattogram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

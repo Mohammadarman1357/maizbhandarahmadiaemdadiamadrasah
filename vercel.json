@@ -1,0 +1,28 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/api",
+      "destination": "/api/express?__vercel_dispatch="
+    },
+    {
+      "source": "/api/:__vercel_dispatch*",
+      "destination": "/api/express"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/api/express?__vercel_dispatch=_seo/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/express?__vercel_dispatch=_seo/sitemap.xml"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,3740 @@
+{
+  "auth": {
+    "user": [],
+    "session": [],
+    "account": [],
+    "verification": []
+  },
+  "collections": {
+    "roles": [
+      {
+        "id": "role-super-admin",
+        "role": "super_admin",
+        "label": {
+          "bn": "সুপার অ্যাডমিন",
+          "en": "Super Admin"
+        },
+        "description": "Complete unrestricted control over identity, theme studio, pages, Better Auth roles, verification queue, and audit logs.",
+        "permissions": [
+          "*"
+        ],
+        "isSystem": true,
+        "updatedAt": "2026-12-04T13:02:03.665Z"
+      },
+      {
+        "id": "role-admin",
+        "role": "admin",
+        "label": {
+          "bn": "অ্যাডমিন",
+          "en": "Admin"
+        },
+        "description": "Configurable administrative permissions for pages, institutional modules, notices, events, media, admissions, and academics.",
+        "permissions": [
+          "cms:pages",
+          "cms:publish",
+          "cms:navigation",
+          "cms:media",
+          "cms:institutional",
+          "academics:manage",
+          "admissions:manage"
+        ],
+        "isSystem": true,
+        "updatedAt": "2026-12-04T13:02:03.667Z"
+      },
+      {
+        "id": "role-editor",
+        "role": "editor",
+        "label": {
+          "bn": "সম্পাদক",
+          "en": "Editor"
+        },
+        "description": "Limited content editor for creating and updating drafts, institutional records, notices, events, and media.",
+        "permissions": [
+          "cms:pages",
+          "cms:media",
+          "cms:institutional"
+        ],
+        "isSystem": true,
+        "updatedAt": "2026-12-04T13:02:03.667Z"
+      },
+      {
+        "id": "role-teacher",
+        "role": "teacher",
+        "label": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "description": "Faculty portal access for assigned class attendance and subject marks entry.",
+        "permissions": [],
+        "isSystem": true,
+        "updatedAt": "2026-12-04T13:02:03.667Z"
+      },
+      {
+        "id": "role-student",
+        "role": "student",
+        "label": {
+          "bn": "শিক্ষার্থী",
+          "en": "Student"
+        },
+        "description": "Student portal access for attendance, class schedule, and published exam results.",
+        "permissions": [],
+        "isSystem": true,
+        "updatedAt": "2026-12-04T13:02:03.667Z"
+      },
+      {
+        "id": "role-guardian",
+        "role": "guardian",
+        "label": {
+          "bn": "অভিভাবক",
+          "en": "Guardian"
+        },
+        "description": "Guardian portal access for linked ward attendance, notices, and results.",
+        "permissions": [],
+        "isSystem": true,
+        "updatedAt": "2026-12-04T13:02:03.667Z"
+      }
+    ],
+    "site_settings": [
+      {
+        "id": "site-settings-primary",
+        "institutionName": {
+          "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা",
+          "en": "Maizbhandar Ahmadia Emdadia Madrasah"
+        },
+        "shortName": {
+          "bn": "মাইজভাণ্ডার মাদ্রাসা",
+          "en": "MAEM"
+        },
+        "arabicName": "المدرسة الاحمدية الامدادية بمائجبهندار",
+        "bismillahArabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+        "bismillahEn": "In the name of Allah, the Most Gracious, the Most Merciful",
+        "tagline": {
+          "bn": "“পড় তোমার প্রভুর নামে, যিনি সৃষ্টি করেছেন”... আল-কোরআন",
+          "en": "“Read in the name of your Lord, who created”... Al-Quran"
+        },
+        "description": {
+          "bn": "“প্রত্যেক মুসলমান নর-নারীর জন্য জ্ঞানার্জন করা ফরজ”.... আল-হাদিস",
+          "en": "“Seeking knowledge is obligatory upon every Muslim man and woman”.... Al-Hadith"
+        },
+        "founderAttribution": {
+          "bn": "প্রতিষ্ঠাতা | সাজ্জাদানশীনে দরবারে গাউছুল আ’জম আলহাজ্ব হযরত মওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)",
+          "en": "Founder | Sajjadanashin of Darbar-e-Gausul Azam Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.)"
+        },
+        "primaryLogoUrl": "",
+        "alternateLogoUrl": "",
+        "faviconUrl": "",
+        "location": {
+          "bn": "গামরীতলা, ফটিকছড়ি, চট্টগ্রাম",
+          "en": "Gamritala, Fatikchhari, Chattogram"
+        },
+        "address": {
+          "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা · গামরীতলা, ফটিকছড়ি, চট্টগ্রাম।",
+          "en": "Maizbhandar Ahmadia Emdadia Madrasah · Gamritala, Fatikchhari, Chattogram."
+        },
+        "officeHours": {
+          "bn": "শনি–বুধ · সকাল ৯:০০–১১:৩০ (মর্নিং শিফ্‌ট), ১১:৩০–৪:০০ (ডে শিফ্‌ট) | বৃহস্পতি · ৯:০০–১:৩৫",
+          "en": "Sat–Wed · 9:00 AM–11:30 AM (Morning Shift), 11:30 AM–4:00 PM (Day Shift) | Thu · 9:00 AM–1:35 PM"
+        },
+        "phone": "01816-035590",
+        "secondaryPhones": [
+          "01820-251026",
+          "01879-968124"
+        ],
+        "email": "",
+        "socialLinks": {
+          "facebook": "",
+          "youtube": "",
+          "website": ""
+        },
+        "copyright": {
+          "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত।",
+          "en": "Maizbhandar Ahmadia Emdadia Madrasah. All rights reserved."
+        },
+        "announcement": {
+          "bn": "শিক্ষাবর্ষ ১ জানুয়ারি থেকে ৩১ ডিসেম্বর · শিশু ও কে.জি থেকে দশম শ্রেণি (দাখিল) পর্যন্ত পাঠদান চলছে",
+          "en": "Academic Year Jan 1 to Dec 31 · Instruction from Shishu & KG through Class 10 (Dakhil)"
+        },
+        "seoDefaults": {
+          "title": {
+            "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা | গামরীতলা, ফটিকছড়ি, চট্টগ্রাম",
+            "en": "Maizbhandar Ahmadia Emdadia Madrasah | Gamritala, Fatikchhari, Chattogram"
+          },
+          "description": {
+            "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা — ধর্মীয়, আধ্যাত্মিক, তাসাওফভিত্তিক ও আধুনিক শিক্ষার সমন্বিত আদর্শ শিক্ষা প্রতিষ্ঠান।",
+            "en": "Maizbhandar Ahmadia Emdadia Madrasah — An ideal institution uniting religious, spiritual, Tasawwuf-based, and modern education in Chattogram."
+          },
+          "ogImageUrl": ""
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "themes": [
+      {
+        "id": "theme-primary",
+        "activePresetName": "Maizbhandar Heritage Ivory",
+        "mode": "light",
+        "light": {
+          "canvas": "#FAF8F1",
+          "surface": "#FFFFFF",
+          "sage": "#E7EFE8",
+          "text": "#252A27",
+          "mutedText": "#5A645E",
+          "border": "#E2DFD5",
+          "primary": "#174C3C",
+          "primaryDark": "#10382C",
+          "secondary": "#287A5A",
+          "highlight": "#B86F55",
+          "accent": "#C5A15B"
+        },
+        "dark": {
+          "canvas": "#0F1613",
+          "surface": "#17211C",
+          "sage": "#1D2C24",
+          "text": "#F5F3EC",
+          "mutedText": "#AAB5AE",
+          "border": "#283930",
+          "primary": "#287A5A",
+          "primaryDark": "#12362B",
+          "secondary": "#389974",
+          "highlight": "#CC8267",
+          "accent": "#C5A15B"
+        },
+        "typography": {
+          "banglaFont": "Hind Siliguri",
+          "englishFont": "Poppins",
+          "editorialFont": "Cormorant Garamond",
+          "baseSizePx": 16,
+          "headingScale": 1
+        },
+        "buttonStyle": "subtle",
+        "surfaceRadiusPx": 8,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "page-home",
+        "slug": "home",
+        "isSystemPage": true,
+        "pageKind": "home",
+        "title": {
+          "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা",
+          "en": "Maizbhandar Ahmadia Emdadia Madrasah"
+        },
+        "subtitle": {
+          "bn": "গামরীতলা, ফটিকছড়ি, চট্টগ্রাম।",
+          "en": "Gamritala, Fatikchhari, Chattogram."
+        },
+        "bannerImageUrl": "",
+        "status": "published",
+        "showInNav": false,
+        "seo": {
+          "title": {
+            "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা | গামরীতলা, ফটিকছড়ি, চট্টগ্রাম",
+            "en": "Maizbhandar Ahmadia Emdadia Madrasah | Gamritala, Fatikchhari, Chattogram"
+          },
+          "description": {
+            "bn": "ধর্মীয়, আধ্যাত্মিক, তাসাওফ ভিত্তিক ও আধুনিক শিক্ষার সমন্বিত আদর্শ শিক্ষা প্রতিষ্ঠান — শিশু ও কে.জি থেকে দাখিল পর্যন্ত।",
+            "en": "Ideal institution integrating religious, spiritual, Tasawwuf-based, and modern education from Shishu & KG through Dakhil."
+          },
+          "ogImageUrl": ""
+        },
+        "sections": [
+          {
+            "id": "sec-home-hero",
+            "pageId": "page-home",
+            "order": 1,
+            "blockType": "hero",
+            "layoutVariant": "split",
+            "visible": true,
+            "backgroundStyle": "canvas",
+            "title": {
+              "bn": "ইসলামী মূল্যবোধ ও আধুনিক শিক্ষার সমন্বয়ে আলোকিত ভবিষ্যৎ",
+              "en": "An Enlightened Future Through Islamic Values and Modern Education"
+            },
+            "subtitle": {
+              "bn": "শিশু থেকে আলিম পর্যন্ত সুশৃঙ্খল শিক্ষার পরিবেশে জ্ঞান, নৈতিকতা, আদর্শ ও মানবিক মূল্যবোধ গড়ে তোলার প্রত্যয়ে আমাদের পথচলা।",
+              "en": "Dedicated to nurturing knowledge, ethics, character, and human values within a disciplined educational environment from Shishu through Alim."
+            },
+            "imageUrl": "",
+            "backgroundImageUrl": "",
+            "ctaPrimary": {
+              "label": {
+                "bn": "ভর্তি সংক্রান্ত তথ্য",
+                "en": "Admission Information"
+              },
+              "href": "/admissions/rules"
+            },
+            "ctaSecondary": {
+              "label": {
+                "bn": "আমাদের সম্পর্কে জানুন",
+                "en": "Learn About Us"
+              },
+              "href": "/about"
+            },
+            "content": {
+              "bn": {
+                "eyebrowLabel": "একটি আদর্শ ইসলামী শিক্ষা প্রতিষ্ঠান",
+                "headline": "ইসলামী মূল্যবোধ ও আধুনিক শিক্ষার সমন্বয়ে আলোকিত ভবিষ্যৎ",
+                "subheadline": "শিশু থেকে আলিম পর্যন্ত সুশৃঙ্খল শিক্ষার পরিবেশে জ্ঞান, নৈতিকতা, আদর্শ ও মানবিক মূল্যবোধ গড়ে তোলার প্রত্যয়ে আমাদের পথচলা।",
+                "levelsIndicator": "শিশু • প্রাথমিক • মাধ্যমিক • আলিম",
+                "locationLine": "গামরীতলা, ফটিকছড়ি, চট্টগ্রাম"
+              },
+              "en": {
+                "eyebrowLabel": "An Ideal Islamic Educational Institution",
+                "headline": "An Enlightened Future Through Islamic Values and Modern Education",
+                "subheadline": "Dedicated to nurturing knowledge, ethics, character, and human values within a disciplined educational environment from Shishu through Alim.",
+                "levelsIndicator": "Shishu • Primary • Secondary • Alim",
+                "locationLine": "Gamritala, Fatikchhari, Chattogram"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-journey",
+            "pageId": "page-home",
+            "order": 2,
+            "blockType": "custom_section",
+            "layoutVariant": "default",
+            "visible": true,
+            "backgroundStyle": "surface",
+            "title": {
+              "bn": "শিশু থেকে আলিম পর্যন্ত ধারাবাহিক শিক্ষার পথচলা",
+              "en": "Educational Journey: From Shishu to Alim"
+            },
+            "subtitle": {
+              "bn": "মর্নিং শিফ্‌ট ও ডে শিফ্‌টের সুশৃঙ্খল পরিবেশে প্রতিটি স্তরে ধর্মীয়, আধ্যাত্মিক ও আধুনিক শিক্ষার সমন্বয়।",
+              "en": "Structured progression across Morning and Day shifts uniting religious, spiritual, and modern scholarship."
+            },
+            "content": {
+              "bn": {
+                "variant": "educational_journey"
+              },
+              "en": {
+                "variant": "educational_journey"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-about",
+            "pageId": "page-home",
+            "order": 3,
+            "blockType": "custom_section",
+            "layoutVariant": "split",
+            "visible": true,
+            "backgroundStyle": "canvas",
+            "title": {
+              "bn": "মাদ্রাসা পরিচিতি ও আধ্যাত্মিক ঐতিহ্য",
+              "en": "About the Madrasah & Spiritual Heritage"
+            },
+            "subtitle": {
+              "bn": "মাইজভাণ্ডার দরবার শরীফের আদর্শ, উদ্দেশ্য, ত্বরীকত, ছলছিলা ও জনহিতকর কার্যক্রমের ধারাবাহিকতায় প্রতিষ্ঠিত।",
+              "en": "Established in the lineage, ideals, objectives, and humanitarian heritage of Maizbhandar Darbar Sharif."
+            },
+            "ctaPrimary": {
+              "label": {
+                "bn": "প্রতিষ্ঠাতার বাণী ও ইতিহাস",
+                "en": "Heritage & Founder Vision"
+              },
+              "href": "/about"
+            },
+            "content": {
+              "bn": {
+                "variant": "about_heritage"
+              },
+              "en": {
+                "variant": "about_heritage"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-leadership",
+            "pageId": "page-home",
+            "order": 4,
+            "blockType": "custom_section",
+            "layoutVariant": "default",
+            "visible": true,
+            "backgroundStyle": "accent",
+            "title": {
+              "bn": "নেতৃত্ব ও পরিচালনার দিকনির্দেশনা",
+              "en": "Leadership Messages & Stewardship"
+            },
+            "subtitle": {
+              "bn": "পরিচালনা কমিটি, অভিভাবক, শিক্ষার্থী ও শিক্ষকের চতুর্মাত্রিক প্রয়াস",
+              "en": "Four-dimensional coordination among managing committee, guardians, students, and teachers"
+            },
+            "content": {
+              "bn": {
+                "variant": "leadership_triptych"
+              },
+              "en": {
+                "variant": "leadership_triptych"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-faculty-governance",
+            "pageId": "page-home",
+            "order": 5,
+            "blockType": "custom_section",
+            "layoutVariant": "default",
+            "visible": true,
+            "backgroundStyle": "surface",
+            "title": {
+              "bn": "অভিজ্ঞ শিক্ষকমণ্ডলী ও পরিচালনা কাঠামো",
+              "en": "Academic Environment, Faculty & Management"
+            },
+            "subtitle": {
+              "bn": "শ্রেণিকক্ষের পাঠদান, মান যাচাই মূল্যায়ন, কেন্দ্রীয় পরিচালনা বোর্ড এবং মাদ্রাসা পরিচালনা কমিটি",
+              "en": "Guided classroom instruction, Man Jachai quality assessment, and dual-board institutional governance"
+            },
+            "content": {
+              "bn": {
+                "variant": "faculty_governance_preview"
+              },
+              "en": {
+                "variant": "faculty_governance_preview"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-admissions-pathway",
+            "pageId": "page-home",
+            "order": 6,
+            "blockType": "custom_section",
+            "layoutVariant": "default",
+            "visible": true,
+            "backgroundStyle": "canvas",
+            "title": {
+              "bn": "ভর্তি সংক্রান্ত তথ্য ও পরীক্ষা পদ্ধতি",
+              "en": "Admission Information & Assessment Rules"
+            },
+            "subtitle": {
+              "bn": "নতুন ভর্তি, পুনঃ ভর্তি এবং ১০০ নম্বরের ভর্তি পরীক্ষা ও শিশু শ্রেণির মৌখিক মূল্যায়ন",
+              "en": "Requirements for new admission, re-admission, the 100-mark admission test, and Shishu oral evaluation"
+            },
+            "content": {
+              "bn": {
+                "variant": "admissions_pathway"
+              },
+              "en": {
+                "variant": "admissions_pathway"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-notices",
+            "pageId": "page-home",
+            "order": 7,
+            "blockType": "announcements_notices",
+            "layoutVariant": "default",
+            "visible": true,
+            "backgroundStyle": "accent",
+            "title": {
+              "bn": "প্রাতিষ্ঠানিক সংবাদ ও প্রজ্ঞাপন",
+              "en": "Institutional News & Circulars"
+            },
+            "subtitle": {
+              "bn": "ভর্তি, পরীক্ষা, অভিভাবক সাক্ষাৎ এবং প্রাতিষ্ঠানিক প্রজ্ঞাপন",
+              "en": "Admissions, examinations, Thursday guardian meetings, and institutional circulars"
+            },
+            "ctaPrimary": {
+              "label": {
+                "bn": "সকল নোটিশ দেখুন",
+                "en": "View All Notices"
+              },
+              "href": "/notices"
+            },
+            "content": {
+              "bn": {
+                "limit": 4
+              },
+              "en": {
+                "limit": 4
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-events",
+            "pageId": "page-home",
+            "order": 8,
+            "blockType": "events_list",
+            "layoutVariant": "default",
+            "visible": true,
+            "backgroundStyle": "canvas",
+            "title": {
+              "bn": "অনুষ্ঠান ও প্রাতিষ্ঠানিক কার্যক্রম",
+              "en": "Events & Institutional Calendar"
+            },
+            "subtitle": {
+              "bn": "অভিভাবক সমাবেশ, প্রাত্যহিক সমাবেশ ও বিশেষ একাডেমিক কার্যক্রম",
+              "en": "Guardian assemblies, daily morning assembly, and extra academic support circles"
+            },
+            "ctaPrimary": {
+              "label": {
+                "bn": "সকল অনুষ্ঠান",
+                "en": "All Events"
+              },
+              "href": "/events"
+            },
+            "content": {
+              "bn": {
+                "limit": 3
+              },
+              "en": {
+                "limit": 3
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-handbook",
+            "pageId": "page-home",
+            "order": 9,
+            "blockType": "custom_section",
+            "layoutVariant": "dark",
+            "visible": true,
+            "backgroundStyle": "primary",
+            "title": {
+              "bn": "শিক্ষার্থী ও অভিভাবক নির্দেশিকা",
+              "en": "Student, Classroom & Parent Handbook"
+            },
+            "subtitle": {
+              "bn": "শৃঙ্খলা, মান যাচাই, ডায়েরী সমন্বয় এবং প্রাতিষ্ঠানিক নিয়মাবলীর পূর্ণাঙ্গ নির্দেশিকা",
+              "en": "Complete institutional handbook covering rules, quality assessment, diary coordination, and conduct"
+            },
+            "content": {
+              "bn": {
+                "variant": "handbook_links"
+              },
+              "en": {
+                "variant": "handbook_links"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-gallery",
+            "pageId": "page-home",
+            "order": 10,
+            "blockType": "image_gallery",
+            "layoutVariant": "default",
+            "visible": true,
+            "backgroundStyle": "surface",
+            "title": {
+              "bn": "ক্যাম্পাস চিত্রশালা ও পরিবেশ",
+              "en": "Campus Gallery & Environment"
+            },
+            "subtitle": {
+              "bn": "অফিসিয়াল আলোকচিত্র মিডিয়া লাইব্রেরি থেকে সংযোজনের জন্য নির্ধারিত",
+              "en": "Dedicated media frames ready for official institutional photography uploaded via Admin Media Library"
+            },
+            "ctaPrimary": {
+              "label": {
+                "bn": "সম্পূর্ণ গ্যালারি",
+                "en": "Explore Gallery"
+              },
+              "href": "/gallery"
+            },
+            "content": {
+              "bn": {
+                "limit": 6
+              },
+              "en": {
+                "limit": 6
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-quote",
+            "pageId": "page-home",
+            "order": 11,
+            "blockType": "sacred_quotes_testimonials",
+            "layoutVariant": "centered",
+            "visible": true,
+            "backgroundStyle": "canvas",
+            "title": {
+              "bn": "আধ্যাত্মিক ও নৈতিক বাণী",
+              "en": "Sacred & Spiritual Guidance"
+            },
+            "subtitle": {
+              "bn": "মাইজভাণ্ডারী দর্শন, কুরআন ও হাদীস থেকে গৃহীত মূল পাথেয়",
+              "en": "Foundational guidance drawn from Al-Quran, Al-Hadith, and Maizbhandari masters"
+            },
+            "content": {
+              "bn": {
+                "quotes": [
+                  {
+                    "text": "“হযরত গাউছুল আ’জম মাইজভাণ্ডারীর আদর্শ ঊর্ধ্বে তুলিয়া ধরিলে বিশ্ববাসীর চোখ চট্টগ্রামের মাইজভাণ্ডার দরবার শরীফের দিকে ঘুরিয়া যাইবে।”",
+                    "source": "অছিয়ে গাউছুল আ’জম (কঃ)"
+                  },
+                  {
+                    "text": "“ঈমান ছাড়া এতেবা হয়না, এতেবা ছাড়া মোতাবেয়ীন হওয়া যায়না।”",
+                    "source": "সাজ্জাদানশীন আলহাজ্ব হযরত মাওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)"
+                  },
+                  {
+                    "text": "‘জ্ঞানার্জনের জন্য সুদূর চীন দেশ হলেও যাও’",
+                    "source": "আল্‌-হাদীস"
+                  }
+                ]
+              },
+              "en": {
+                "quotes": [
+                  {
+                    "text": "“If the ideals of Hazrat Gausul Azam Maizbhandari are upheld, the eyes of the people of the world will turn toward Maizbhandar Darbar Sharif in Chattogram.”",
+                    "source": "Osi-e-Gausul Azam (RA)"
+                  },
+                  {
+                    "text": "“Without Iman there is no Eteba (following); without Eteba one cannot become a Mutabai (true follower).”",
+                    "source": "Sajjadanashin Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.)"
+                  },
+                  {
+                    "text": "“Seek knowledge even if you have to go as far as China”",
+                    "source": "Al-Hadith"
+                  }
+                ]
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          },
+          {
+            "id": "sec-home-cta",
+            "pageId": "page-home",
+            "order": 12,
+            "blockType": "cta",
+            "layoutVariant": "centered",
+            "visible": true,
+            "backgroundStyle": "primary",
+            "title": {
+              "bn": "যোগাযোগ ও ভর্তি সংক্রান্ত সহায়তা",
+              "en": "Admissions & Office Contact"
+            },
+            "subtitle": {
+              "bn": "শিশু শ্রেণি থেকে আলিম পর্যায়ের ভর্তি ও একাডেমিক তথ্যের জন্য সরাসরি কার্যালয়ে যোগাযোগ করুন অথবা অনলাইন আবেদন জমা দিন।",
+              "en": "Contact our administrative office or submit an online inquiry and admission application."
+            },
+            "ctaPrimary": {
+              "label": {
+                "bn": "অনলাইন ভর্তি আবেদন",
+                "en": "Apply Online"
+              },
+              "href": "/admissions/apply"
+            },
+            "ctaSecondary": {
+              "label": {
+                "bn": "যোগাযোগ করুন",
+                "en": "Contact Office"
+              },
+              "href": "/contact"
+            },
+            "content": {
+              "bn": {
+                "kicker": "গামরীতলা, ফটিকছড়ি, চট্টগ্রাম"
+              },
+              "en": {
+                "kicker": "Gamritala, Fatikchhari, Chattogram"
+              }
+            },
+            "updatedAt": "2026-01-15T06:00:00.000Z"
+          }
+        ],
+        "createdAt": "2026-01-15T06:00:00.000Z",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "navigation": [
+      {
+        "id": "nav-h-home",
+        "location": "header",
+        "label": {
+          "bn": "হোম",
+          "en": "Home"
+        },
+        "href": "/",
+        "isExternal": false,
+        "order": 1,
+        "visible": true
+      },
+      {
+        "id": "nav-h-about",
+        "location": "header",
+        "label": {
+          "bn": "পরিচিতি ও পরিচালনা",
+          "en": "About & Governance"
+        },
+        "href": "/about",
+        "isExternal": false,
+        "order": 2,
+        "visible": true,
+        "children": [
+          {
+            "id": "nav-h-about-ov",
+            "label": {
+              "bn": "প্রতিষ্ঠান পরিচিতি",
+              "en": "About the Madrasah"
+            },
+            "href": "/about",
+            "isExternal": false,
+            "order": 1,
+            "visible": true
+          },
+          {
+            "id": "nav-h-about-hist",
+            "label": {
+              "bn": "ইতিহাস ও ঐতিহ্য",
+              "en": "Institutional History"
+            },
+            "href": "/about/history",
+            "isExternal": false,
+            "order": 2,
+            "visible": true
+          },
+          {
+            "id": "nav-h-about-founder",
+            "label": {
+              "bn": "প্রতিষ্ঠাতার বাণী",
+              "en": "Founder's Message"
+            },
+            "href": "/about/founder",
+            "isExternal": false,
+            "order": 3,
+            "visible": true
+          },
+          {
+            "id": "nav-h-about-pres",
+            "label": {
+              "bn": "সভাপতির বক্তব্য",
+              "en": "President's Statement"
+            },
+            "href": "/about/president",
+            "isExternal": false,
+            "order": 4,
+            "visible": true
+          },
+          {
+            "id": "nav-h-about-head",
+            "label": {
+              "bn": "প্রতিষ্ঠান প্রধানের বক্তব্য",
+              "en": "Head of Institution"
+            },
+            "href": "/about/head-of-institution",
+            "isExternal": false,
+            "order": 5,
+            "visible": true
+          },
+          {
+            "id": "nav-h-about-cmb",
+            "label": {
+              "bn": "কেন্দ্রীয় পরিচালনা বোর্ড",
+              "en": "Central Management Board"
+            },
+            "href": "/about/central-board",
+            "isExternal": false,
+            "order": 6,
+            "visible": true
+          },
+          {
+            "id": "nav-h-about-mmc",
+            "label": {
+              "bn": "মাদ্রাসা পরিচালনা কমিটি",
+              "en": "Managing Committee"
+            },
+            "href": "/about/managing-committee",
+            "isExternal": false,
+            "order": 7,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "id": "nav-h-academics",
+        "location": "header",
+        "label": {
+          "bn": "একাডেমিক",
+          "en": "Academics"
+        },
+        "href": "/academics",
+        "isExternal": false,
+        "order": 3,
+        "visible": true,
+        "children": [
+          {
+            "id": "nav-h-acad-ov",
+            "label": {
+              "bn": "একাডেমিক ও শিফ্‌ট তথ্য",
+              "en": "Academics & Shifts"
+            },
+            "href": "/academics",
+            "isExternal": false,
+            "order": 1,
+            "visible": true
+          },
+          {
+            "id": "nav-h-acad-prog",
+            "label": {
+              "bn": "বিভাগ ও শ্রেণিসমূহ",
+              "en": "Programs & Divisions"
+            },
+            "href": "/academics/programs",
+            "isExternal": false,
+            "order": 2,
+            "visible": true
+          },
+          {
+            "id": "nav-h-acad-teachers",
+            "label": {
+              "bn": "শিক্ষক ও স্টাফ পরিচিতি",
+              "en": "Teachers & Staff"
+            },
+            "href": "/academics/teachers",
+            "isExternal": false,
+            "order": 3,
+            "visible": true
+          },
+          {
+            "id": "nav-h-acad-marks",
+            "label": {
+              "bn": "নম্বর বণ্টন",
+              "en": "Marks Distribution"
+            },
+            "href": "/academics/marks-distribution",
+            "isExternal": false,
+            "order": 4,
+            "visible": true
+          },
+          {
+            "id": "nav-h-acad-rules",
+            "label": {
+              "bn": "প্রাতিষ্ঠানিক নিয়মাবলী",
+              "en": "Institutional Rules"
+            },
+            "href": "/academics/rules",
+            "isExternal": false,
+            "order": 5,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "id": "nav-h-admissions",
+        "location": "header",
+        "label": {
+          "bn": "ভর্তি",
+          "en": "Admissions"
+        },
+        "href": "/admissions",
+        "isExternal": false,
+        "order": 4,
+        "visible": true,
+        "children": [
+          {
+            "id": "nav-h-adm-info",
+            "label": {
+              "bn": "ভর্তি তথ্য ও স্ট্যাটাস যাচাই",
+              "en": "Admission Info & Tracking"
+            },
+            "href": "/admissions",
+            "isExternal": false,
+            "order": 1,
+            "visible": true
+          },
+          {
+            "id": "nav-h-adm-rules",
+            "label": {
+              "bn": "ভর্তি ও পরীক্ষা নিয়মাবলী",
+              "en": "Admission & Exam Rules"
+            },
+            "href": "/admissions/rules",
+            "isExternal": false,
+            "order": 2,
+            "visible": true
+          },
+          {
+            "id": "nav-h-adm-apply",
+            "label": {
+              "bn": "অনলাইন ভর্তি আবেদন",
+              "en": "Online Application"
+            },
+            "href": "/admissions/apply",
+            "isExternal": false,
+            "order": 3,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "id": "nav-h-guidelines",
+        "location": "header",
+        "label": {
+          "bn": "নির্দেশনা ও জীবন",
+          "en": "Guidelines"
+        },
+        "href": "/campus-life",
+        "isExternal": false,
+        "order": 5,
+        "visible": true,
+        "children": [
+          {
+            "id": "nav-h-guide-campus",
+            "label": {
+              "bn": "শিক্ষাঙ্গন ও মূল্যবোধ",
+              "en": "Campus Life"
+            },
+            "href": "/campus-life",
+            "isExternal": false,
+            "order": 1,
+            "visible": true
+          },
+          {
+            "id": "nav-h-guide-guar",
+            "label": {
+              "bn": "অভিভাবক নির্দেশিকা",
+              "en": "Guardian Information"
+            },
+            "href": "/campus-life/guardian-guidelines",
+            "isExternal": false,
+            "order": 2,
+            "visible": true
+          },
+          {
+            "id": "nav-h-guide-stu",
+            "label": {
+              "bn": "শিক্ষার্থীদের প্রতি নির্দেশ",
+              "en": "Student Instructions"
+            },
+            "href": "/campus-life/student-instructions",
+            "isExternal": false,
+            "order": 3,
+            "visible": true
+          },
+          {
+            "id": "nav-h-guide-cls",
+            "label": {
+              "bn": "শ্রেণিকক্ষের শৃঙ্খলা বিধান",
+              "en": "Classroom Discipline"
+            },
+            "href": "/campus-life/classroom-discipline",
+            "isExternal": false,
+            "order": 4,
+            "visible": true
+          },
+          {
+            "id": "nav-h-guide-par",
+            "label": {
+              "bn": "পিতা-মাতার প্রতি জ্ঞাতব্য",
+              "en": "Parent Guidelines"
+            },
+            "href": "/campus-life/parent-guidance",
+            "isExternal": false,
+            "order": 5,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "id": "nav-h-updates",
+        "location": "header",
+        "label": {
+          "bn": "সংবাদ ও রিসোর্স",
+          "en": "Updates & Resources"
+        },
+        "href": "/notices",
+        "isExternal": false,
+        "order": 6,
+        "visible": true,
+        "children": [
+          {
+            "id": "nav-h-upd-notices",
+            "label": {
+              "bn": "নোটিশ ও ঘোষণা",
+              "en": "Notices & Announcements"
+            },
+            "href": "/notices",
+            "isExternal": false,
+            "order": 1,
+            "visible": true
+          },
+          {
+            "id": "nav-h-upd-events",
+            "label": {
+              "bn": "অনুষ্ঠান ও কার্যক্রম",
+              "en": "Events"
+            },
+            "href": "/events",
+            "isExternal": false,
+            "order": 2,
+            "visible": true
+          },
+          {
+            "id": "nav-h-upd-gallery",
+            "label": {
+              "bn": "ফটো গ্যালারি",
+              "en": "Gallery"
+            },
+            "href": "/gallery",
+            "isExternal": false,
+            "order": 3,
+            "visible": true
+          },
+          {
+            "id": "nav-h-upd-downloads",
+            "label": {
+              "bn": "ডাউনলোড ও নথিপত্র",
+              "en": "Downloads & Documents"
+            },
+            "href": "/downloads",
+            "isExternal": false,
+            "order": 4,
+            "visible": true
+          }
+        ]
+      },
+      {
+        "id": "nav-h-contact",
+        "location": "header",
+        "label": {
+          "bn": "যোগাযোগ",
+          "en": "Contact"
+        },
+        "href": "/contact",
+        "isExternal": false,
+        "order": 7,
+        "visible": true
+      },
+      {
+        "id": "nav-f-about",
+        "location": "footer",
+        "groupKey": "institution",
+        "label": {
+          "bn": "প্রতিষ্ঠান পরিচিতি",
+          "en": "About the Madrasah"
+        },
+        "href": "/about",
+        "isExternal": false,
+        "order": 1,
+        "visible": true
+      },
+      {
+        "id": "nav-f-founder",
+        "location": "footer",
+        "groupKey": "institution",
+        "label": {
+          "bn": "প্রতিষ্ঠাতার বাণী",
+          "en": "Founder's Message"
+        },
+        "href": "/about/founder",
+        "isExternal": false,
+        "order": 2,
+        "visible": true
+      },
+      {
+        "id": "nav-f-president",
+        "location": "footer",
+        "groupKey": "institution",
+        "label": {
+          "bn": "সভাপতির বক্তব্য",
+          "en": "President's Statement"
+        },
+        "href": "/about/president",
+        "isExternal": false,
+        "order": 3,
+        "visible": true
+      },
+      {
+        "id": "nav-f-head",
+        "location": "footer",
+        "groupKey": "institution",
+        "label": {
+          "bn": "প্রতিষ্ঠান প্রধানের বক্তব্য",
+          "en": "Head of Institution"
+        },
+        "href": "/about/head-of-institution",
+        "isExternal": false,
+        "order": 4,
+        "visible": true
+      },
+      {
+        "id": "nav-f-cmb",
+        "location": "footer",
+        "groupKey": "institution",
+        "label": {
+          "bn": "কেন্দ্রীয় পরিচালনা বোর্ড",
+          "en": "Central Management Board"
+        },
+        "href": "/about/central-board",
+        "isExternal": false,
+        "order": 5,
+        "visible": true
+      },
+      {
+        "id": "nav-f-mmc",
+        "location": "footer",
+        "groupKey": "institution",
+        "label": {
+          "bn": "মাদ্রাসা পরিচালনা কমিটি",
+          "en": "Managing Committee"
+        },
+        "href": "/about/managing-committee",
+        "isExternal": false,
+        "order": 6,
+        "visible": true
+      },
+      {
+        "id": "nav-f-teachers",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "শিক্ষক পরিচিতি",
+          "en": "Teachers & Staff"
+        },
+        "href": "/academics/teachers",
+        "isExternal": false,
+        "order": 1,
+        "visible": true
+      },
+      {
+        "id": "nav-f-adm-rules",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "ভর্তি ও পরীক্ষা নিয়মাবলী",
+          "en": "Admission & Exam Rules"
+        },
+        "href": "/admissions/rules",
+        "isExternal": false,
+        "order": 2,
+        "visible": true
+      },
+      {
+        "id": "nav-f-marks",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "নম্বর বণ্টন",
+          "en": "Marks Distribution"
+        },
+        "href": "/academics/marks-distribution",
+        "isExternal": false,
+        "order": 3,
+        "visible": true
+      },
+      {
+        "id": "nav-f-rules",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "প্রাতিষ্ঠানিক নিয়মাবলী",
+          "en": "Institutional Rules"
+        },
+        "href": "/academics/rules",
+        "isExternal": false,
+        "order": 4,
+        "visible": true
+      },
+      {
+        "id": "nav-f-stu-inst",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "শিক্ষার্থীদের প্রতি নির্দেশ",
+          "en": "Student Instructions"
+        },
+        "href": "/campus-life/student-instructions",
+        "isExternal": false,
+        "order": 5,
+        "visible": true
+      },
+      {
+        "id": "nav-f-parent",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "পিতা-মাতার প্রতি জ্ঞাতব্য",
+          "en": "Parent Guidelines"
+        },
+        "href": "/campus-life/parent-guidance",
+        "isExternal": false,
+        "order": 6,
+        "visible": true
+      },
+      {
+        "id": "nav-f-downloads",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "ডাউনলোড ও নথিপত্র",
+          "en": "Downloads & Documents"
+        },
+        "href": "/downloads",
+        "isExternal": false,
+        "order": 7,
+        "visible": true
+      },
+      {
+        "id": "nav-f-privacy",
+        "location": "footer",
+        "groupKey": "academics",
+        "label": {
+          "bn": "গোপনীয়তা নীতি",
+          "en": "Privacy Policy"
+        },
+        "href": "/privacy-policy",
+        "isExternal": false,
+        "order": 8,
+        "visible": true
+      }
+    ],
+    "media": [],
+    "documents": [
+      {
+        "id": "doc-01",
+        "title": {
+          "bn": "মাদ্রাসা ডায়েরী — ভর্তি, পরীক্ষা ও নম্বর বণ্টন নির্দেশিকা (অফিশিয়াল টেক্সট)",
+          "en": "Madrasah Diary — Admission, Exam & Marks Distribution Guide (Official Extract)"
+        },
+        "description": {
+          "bn": "মূল পুস্তিকা থেকে সংকলিত ভর্তি, মান যাচাই, নম্বর বণ্টন ও প্রাতিষ্ঠানিক নিয়মাবলী। প্রশাসনিক পিডিএফ আপলোড সাপেক্ষে ডাউনলোডযোগ্য।",
+          "en": "Official extract covering admission requirements, Man Jachai quality assessment, marks distribution, and institutional rules. Replaceable with official PDF upload via Media Library."
+        },
+        "category": "admission",
+        "fileUrl": "/api/public/documents/doc-01/export",
+        "fileName": "maem-admission-exam-handbook.txt",
+        "mimeType": "text/plain; charset=utf-8",
+        "sizeLabel": "12 KB",
+        "downloadCount": 0,
+        "status": "published",
+        "order": 1,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "doc-02",
+        "title": {
+          "bn": "শিক্ষার্থী ও অভিভাবক নির্দেশনা সংকলন",
+          "en": "Student Discipline & Parent Guidance Compendium"
+        },
+        "description": {
+          "bn": "শিক্ষার্থীদের ১২টি নির্দেশনা, শ্রেণিকক্ষের ১২টি শৃঙ্খলা বিধান এবং অভিভাবকদের ১১টি করণীয়।",
+          "en": "Contains the 12 instructions for students, 12 classroom discipline rules, and 11 parent/guardian action points."
+        },
+        "category": "policy",
+        "fileUrl": "/api/public/documents/doc-02/export",
+        "fileName": "maem-student-parent-guidelines.txt",
+        "mimeType": "text/plain; charset=utf-8",
+        "sizeLabel": "10 KB",
+        "downloadCount": 0,
+        "status": "published",
+        "order": 2,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "binary_files": [],
+    "institutional_profiles": [
+      {
+        "id": "prof-cover-identity",
+        "key": "cover_identity",
+        "title": {
+          "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা",
+          "en": "Maizbhandar Ahmadia Emdadia Madrasah"
+        },
+        "subtitle": {
+          "bn": "গামরীতলা, ফটিকছড়ি, চট্টগ্রাম।",
+          "en": "Gamritala, Fatikchhari, Chattogram."
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "arabicInvocation": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "quranEpigraph": "“পড় তোমার প্রভুর নামে, যিনি সৃষ্টি করেছেন”... আল-কোরআন",
+          "hadithEpigraph": "“প্রত্যেক মুসলমান নর-নারীর জন্য জ্ঞানার্জন করা ফরজ”.... আল-হাদিস",
+          "arabicName": "المدرسة الاحمدية الامدادية بمائجبهندار",
+          "institutionName": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা",
+          "founderAttribution": "প্রতিষ্ঠাতা | সাজ্জাদানশীনে দরবারে গাউছুল আ’জম আলহাজ্ব হযরত মওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)",
+          "diaryFields": [
+            "নাম : ............................",
+            "শ্রেণি : ............................",
+            "রোল : ............................"
+          ],
+          "footerAddress": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা · গামরীতলা, ফটিকছড়ি, চট্টগ্রাম।"
+        },
+        "dataEn": {
+          "arabicInvocation": "In the name of Allah, the Most Gracious, the Most Merciful",
+          "quranEpigraph": "“Read in the name of your Lord, who created”... Al-Quran",
+          "hadithEpigraph": "“Seeking knowledge is obligatory upon every Muslim man and woman”.... Al-Hadith",
+          "arabicName": "المدرسة الاحمدية الامدادية بمائجبهندار",
+          "institutionName": "Maizbhandar Ahmadia Emdadia Madrasah",
+          "founderAttribution": "Founder | Sajjadanashin of Darbar-e-Gausul Azam Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.)",
+          "diaryFields": [
+            "Name: ............................",
+            "Class: ............................",
+            "Roll: ............................"
+          ],
+          "footerAddress": "Maizbhandar Ahmadia Emdadia Madrasah · Gamritala, Fatikchhari, Chattogram."
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-founder-message",
+        "key": "founder_message",
+        "title": {
+          "bn": "প্রতিষ্ঠাতার বাণী",
+          "en": "Founder's Message"
+        },
+        "subtitle": {
+          "bn": "আলহাজ্ব হযরত মাওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)",
+          "en": "Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.)"
+        },
+        "portraitUrl": "",
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "salutation": "",
+          "paragraphs": [
+            "মহান আল্লাহ রাব্বুল আলামীনের অশেষ শোকরিয়া, নবী করিম (দঃ) এঁর অফুরন্ত রহমতে এবং ইমামুল আউলিয়া হযরত গাউছুল আ’জম মাইজভাণ্ডারী (কঃ) ও আমার মুর্শিদ অছিয়ে গাউছুল আ’জম (কঃ) এঁর মেহেরবাণীতে হযরত গাউছুল আ’জম মাইজভাণ্ডারী মাওলানা শাহ্ ছুফী সৈয়দ আহমদ উল্লাহ (কঃ) এবং অছিয়ে গাউছুল আ’জম হযরত মাওলানা শাহ্ ছুফী সৈয়দ দেলাওর হোসাইন মাইজভাণ্ডারী (কঃ) এঁর আদর্শ, উদ্দেশ্য, ত্বরীকত, ছলছিলা, শাজরা ও জনহিতকর কার্যক্রমের ধারাবাহিকতায় “মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা” নামকরণ করে একটি আদর্শ মাদ্রাসা চালু করেছি। প্রতিষ্ঠালগ্ন হতে এটি ফোরকানিয়া ও ইবতেদায়ী হিসেবে চালু হলেও বর্তমানে ইহা দাখিল পর্যন্ত চালু হয়ে আসছে। পর্যায়ক্রমে ইহা ‘আলীয়া’ মাদ্রাসায় রূপান্তরিত করার ইচ্ছা আমার রয়েছে। মাদ্রাসার শিক্ষার্থীরা যাতে কুরআন-হাদীস, ইজমা কিয়াসের ভিত্তিতে বেলায়েতের প্রকৃত হাক্বীকত (স্বরূপ) বিশ্ববাসীর কাছে তুলে ধরতে পারে সেটাই আমার মূল লক্ষ্য এবং এ কারণে অত্র মাদ্রাসা প্রতিষ্ঠিত। এ মাদ্রাসা প্রতিষ্ঠায় যারা অক্লান্ত পরিশ্রম করেছেন, আর্থিক অনুদান, জমি দিয়েছেন ও বিভিন্ন উৎসাহ-উদ্দীপনা সৃষ্টিমূলক কর্মকাণ্ডে অংশ নিয়েছেন এবং ছাত্র-ছাত্রী দিয়ে সহযোগিতা করেছেন তাঁদের সবাইকে জানাই আন্তরিক মোবারকবাদ।"
+          ],
+          "signatureLines": [
+            "আরজগুজার",
+            "আলহাজ্ব সৈয়দ এমদাদুল হক মাইজভাণ্ডারী",
+            "প্রতিষ্ঠাতা",
+            "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা।"
+          ],
+          "bottomQuote": "“তাহাজ্জুদের নামাজ পড়িও, সালাতুত্ তাসবীহের নামাজ পড়িও।” ... হযরত গাউছুল আ’জম মাইজভাণ্ডারী (কঃ)"
+        },
+        "dataEn": {
+          "salutation": "",
+          "paragraphs": [
+            "With boundless gratitude to Almighty Allah, endless mercy of Prophet Muhammad (PBUH), and the grace of Imamul Auliya Hazrat Gausul Azam Maizbhandari (RA) and my Murshid Osi-e-Gausul Azam (RA), following the ideals, objectives, Tariqat, Silsila, Shajra, and humanitarian works of Hazrat Gausul Azam Maizbhandari Maulana Shah Sufi Syed Ahmad Ullah (RA) and Osi-e-Gausul Azam Hazrat Maulana Shah Sufi Syed Delaor Hossain Maizbhandari (RA), I have established an ideal madrasah named \"Maizbhandar Ahmadia Emdadia Madrasah.\" Although it began from its inception as a Furqania and Ebtedayee madrasah, it currently runs up to Dakhil. Gradually, I intend to transform it into an 'Alia' madrasah. My core objective is for the students of this madrasah to present the true essence (Haqiqat) of Wilayat to the world based on the Quran, Hadith, Ijma, and Qiyas, and this is why this madrasah was founded. I extend my heartfelt congratulations to all those who worked tirelessly to establish this madrasah, contributed financial donations or land, participated in motivational activities, and supported it through students."
+          ],
+          "signatureLines": [
+            "Respectfully submitted by",
+            "Alhaj Syed Emdadul Huq Maizbhandari",
+            "Founder",
+            "Maizbhandar Ahmadia Emdadia Madrasah."
+          ],
+          "bottomQuote": "“Offer Tahajjud prayer and offer Salatut Tasbih prayer.” ... Hazrat Gausul Azam Maizbhandari (RA)"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-president-statement",
+        "key": "president_statement",
+        "title": {
+          "bn": "সভাপতির বক্তব্য",
+          "en": "President's Statement"
+        },
+        "subtitle": {
+          "bn": "আলহাজ্ব সৈয়দ আহমদ হোসাইন মুহাম্মদ ইরফানুল হক মাইজভাণ্ডারী · সভাপতি, পরিচালনা কমিটি",
+          "en": "Alhaj Syed Ahmad Hossain Muhammad Irfanul Huq Maizbhandari · President, Managing Committee"
+        },
+        "portraitUrl": "",
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "salutation": "সম্মানিত অভিভাবকমণ্ডলী, আস্‌সালামু আলাইকুম।",
+          "poemEpigraph": "“লক্ষ আশা অন্তরে, ঘুমিয়ে আছে মন্তরে ঘুমিয়ে আছে শিশুর পিতা, সব শিশুরই অন্তরে”।",
+          "paragraphs": [
+            "শিশু তার নিজের ভেতর একটি সুপ্ত প্রতিভা নিয়েই জন্মগ্রহণ করে। প্রত্যেক শিশুর পিতা-মাতাই যদিওবা নিজ নিজ সন্তানের প্রথম, সর্বোত্তম এবং মৌলিক শিক্ষক তথাপি সন্তানের শিক্ষা লাভের প্রক্রিয়া শিক্ষা প্রতিষ্ঠান। একটি মানসম্মত শিক্ষা প্রতিষ্ঠান ও পাঠদান বর্তমান সময়ের অনিবার্য দাবি যা পরিপূরণে আমরা বদ্ধপরিকর। আপনাদের সন্তানের জন্য আমাদের এ “মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া” মাদ্রাসাকে নির্বাচিত করায় আপনাদেরকে আন্তরিক অভিনন্দন ও মোবারকবাদ।",
+            "ধর্মীয়, আধ্যাত্মিক এবং তাসাওফ ভিত্তিক শিক্ষা প্রদানের মাধ্যমে শিক্ষার্থীদেরকে আরবী, উর্দু, ফার্সী, বাংলা, ইংরেজী, গণিত, বিজ্ঞানসহ আধুনিক শিক্ষায় শিক্ষিত করাই আমাদের উদ্দেশ্য।",
+            "এ লক্ষ্যকে বাস্তবে রূপদানের জন্য প্রয়োজন পরিচালনা কমিটি-অভিভাবক-শিক্ষার্থী-শিক্ষক এই চতুর্মাত্রিক প্রয়াস। পারস্পরিক সহযোগিতা, শ্রদ্ধাবোধ, ভালবাসা এবং সমন্বয়ের মাধ্যমেই অভীষ্ট লক্ষ্যে পৌঁছানো যায়। “ডায়েরী” হচ্ছে এ চমৎকার সমন্বয়ের একটি অতি কার্যকর উপায়।",
+            "আমি আশা করবো শিক্ষার্থীরা যথাসময়ে মাদ্রাসায় উপস্থিত হবে, নিয়মিত বাড়িতে লেখাপড়া করবে এবং বাড়ির কাজগুলো ঠিকমত আদায় করবে। অভিভাবক হিসাবে আপনার অভিমত ব্যক্ত করবেন এটাই আমাদের দৃঢ় প্রত্যাশা। পরিশেষে আপনাদের, শিক্ষার্থীদের এবং সংশ্লিষ্ট সকলের নিরন্তর কল্যাণ কামনা করছি। মহান রাব্বুল আলামীন আমাদের সকলকে অভীষ্ট লক্ষ্যে পৌঁছার তৌফিক আতা করুন। আমিন।"
+          ],
+          "signatureLines": [
+            "সালামান্তে-",
+            "আলহাজ্ব সৈয়দ আহমদ হোসাইন মুহাম্মদ ইরফানুল হক মাইজভাণ্ডারী",
+            "সভাপতি",
+            "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা পরিচালনা কমিটি"
+          ],
+          "bottomQuote": "“হালাল খাও, হারাম খাইওনা, কবুতরের মত বাছিয়া খাও।” .. হযরত গাউছুল আ’জম মাইজভাণ্ডারী (কঃ)"
+        },
+        "dataEn": {
+          "salutation": "Respected guardians, Assalamu Alaikum.",
+          "poemEpigraph": "“With a million hopes within, sleeping in the inner core, Sleeps the father of the child, within every child's core.”",
+          "paragraphs": [
+            "A child is born with a latent talent inside. Although every child's parents are their own child's first, best, and foundational teachers, the structured process of a child's education takes place in an educational institution. A quality educational institution and standard teaching are unavoidable demands of the present time, which we are committed to fulfilling. We extend our sincere congratulations and greetings to you for choosing our \"Maizbhandar Ahmadia Emdadia\" Madrasah for your child.",
+            "Our goal is to educate students in modern subjects—including Arabic, Urdu, Persian, Bengali, English, mathematics, and science—alongside religious, spiritual, and Tasawwuf-based education.",
+            "Realizing this goal requires a four-dimensional effort involving the managing committee, guardians, students, and teachers. Desired goals can be achieved only through mutual cooperation, respect, love, and coordination. The \"Diary\" is a very effective means for this wonderful coordination.",
+            "I hope that students will attend the madrasah on time, study regularly at home, and complete their homework properly. It is our firm expectation that you will share your opinions as a guardian. Finally, I wish continuous well-being for you, the students, and everyone concerned. May Almighty Rabbul Alamin grant us all the Tawfiq to reach our desired goals. Amen."
+          ],
+          "signatureLines": [
+            "With regards,",
+            "Alhaj Syed Ahmad Hossain Muhammad Irfanul Huq Maizbhandari",
+            "President",
+            "Maizbhandar Ahmadia Emdadia Madrasah Managing Committee"
+          ],
+          "bottomQuote": "“Eat what is halal, do not eat what is haram; pick and eat carefully like a pigeon.” .. Hazrat Gausul Azam Maizbhandari (RA)"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-head-statement",
+        "key": "head_statement",
+        "title": {
+          "bn": "প্রতিষ্ঠান প্রধানের বক্তব্য",
+          "en": "Statement of the Head of Institution"
+        },
+        "subtitle": {
+          "bn": "মাওলানা মুহাম্মদ সালাহউদ্দিন · সুপার/সচিব",
+          "en": "Mawlana Mohammad Salahuddin · Superintendent/Secretary"
+        },
+        "portraitUrl": "",
+        "verificationStatus": "pending_verification",
+        "status": "published",
+        "dataBn": {
+          "salutation": "সম্মানিত অভিভাবকমণ্ডলী, “আস্‌সালামু আলাইকুম”।",
+          "paragraphs": [
+            "মাইজভাণ্ডার দরবার শরীফ অধ্যাধ্য শরাফতের প্রতিষ্ঠাতা প্রাণপুরুষ ইমামুল আউলিয়া হযরত গাউছুল আ’জম মাইজভাণ্ডারী মাওলানা শাহ্ ছুফী সৈয়দ আহমদ উল্লাহ (কঃ) এবং তাঁর গদীর স্থলাভিষিক্ত রূহী ওয়ারেছ সাজ্জাদানশীন হযরত মাওলানা শাহ্ ছুফী সৈয়দ দেলাওর হোসাইন মাইজভাণ্ডারী (কঃ) এর সজরার ধারাবাহিকতায় গদীর স্থলাভিষিক্ত মনোনীত একমাত্র রূহী ওয়ারেছ সাজ্জাদানশীন আলহাজ্ব হযরত মাওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ) প্রতিষ্ঠিত “মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসায়” আপনার সন্তানকে লেখাপড়া করার উদ্দেশ্যে ভর্তি করেছেন এ জন্য আন্তরিক কৃতজ্ঞতা প্রকাশ করছি। এ মাদ্রাসার প্রতিষ্ঠালগ্ন হতে যারা বিভিন্নভাবে সাহায্য সহযোগিতা করেছেন তাদেরকে ধন্যবাদ। বিশেষ করে অত্র মাদ্রাসার কেন্দ্রীয় পরিচালনা বোর্ড, ও পরিচালনা কমিটি তাঁদের মেধা, শ্রম ও আন্তরিকতা দিয়ে সুচারুরূপে অত্র মাদ্রাসার পরিচালনায় যাঁরা সহযোগিতা দিচ্ছেন তাঁদের সকলকে জানাই সালাম ও অভিনন্দন।",
+            "মাদ্রাসার শিক্ষক, অভিভাবক ও শিক্ষার্থীর সাথে অবিচ্ছেদ্য সম্পর্কের মূল হচ্ছে “ডায়েরী”। ডায়েরী অনুসরণের ফলে সুশৃঙ্খল শিক্ষা ব্যবস্থা কায়েমের মাধ্যমে সুনির্দিষ্ট লক্ষ্যে পৌঁছানো যায়। এর মাধ্যমে অত্র মাদ্রাসার নিয়ম-কানুন ও দিক নির্দেশনা অনুসরণপূর্বক সকল অভিভাবক এবং শিক্ষার্থীরা সচেতন ও তা প্রতিপালনে সচেষ্ট থাকবেন -এ আমার দৃঢ় বিশ্বাস।",
+            "সকলের সমন্বিত প্রয়াসে অত্র মাদ্রাসা উত্তরোত্তর উন্নতির চরম সোপানে পৌঁছে একটি আদর্শ মাদ্রাসা হিসাবে গড়ে উঠুক এটাই সৃষ্টিকর্তার দরবারে প্রার্থনা। আপনাদের গঠনমূলক পরামর্শ ও সহযোগিতা একান্ত কাম্য।"
+          ],
+          "signatureLines": [
+            "ধন্যবাদান্তে-",
+            "মাওলানা মুহাম্মদ সালাহউদ্দিন,",
+            "সুপার/সচিব",
+            "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা।"
+          ],
+          "bottomQuote": "“হযরত গাউছুল আ’জম মাইজভাণ্ডারীর আদর্শ ঊর্ধ্বে তুলিয়া ধরিলে বিশ্ববাসীর চোখ চট্টগ্রামের মাইজভাণ্ডার দরবার শরীফের দিকে ঘুরিয়া যাইবে।” ........ অছিয়ে গাউছুল আ’জম (কঃ)"
+        },
+        "dataEn": {
+          "salutation": "Respected guardians, “Assalamu Alaikum.”",
+          "paragraphs": [
+            "I express my heartfelt gratitude that you have admitted your child for studies at \"Maizbhandar Ahmadia Emdadia Madrasah,\" founded by Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.), the sole nominated spiritual heir (Ruhi Wares) and Sajjadanashin succeeding to the seat in the Shajara lineage of Hazrat Maulana Shah Sufi Syed Delaor Hossain Maizbhandari (RA), who succeeded the seat of Imamul Auliya Hazrat Gausul Azam Maizbhandari Maulana Shah Sufi Syed Ahmad Ullah (RA), the founding lifeforce of Maizbhandar Darbar Sharif. Thanks to all who have helped and cooperated in various ways since the founding of this madrasah. In particular, I offer greetings and congratulations to all members of the Central Management Board and Managing Committee of this madrasah who are supporting its smooth operation with their intellect, labor, and sincerity.",
+            "The key to the inseparable relationship among madrasah teachers, guardians, and students is the \"Diary.\" Following the diary allows us to reach specific goals by establishing a disciplined educational system. Through this, I firmly believe that all guardians and students will remain aware of and strive to follow the rules, regulations, and guidelines of this madrasah.",
+            "I pray to the court of the Creator that through the combined efforts of all, this madrasah reaches the highest heights of progress and develops into an ideal madrasah. Your constructive advice and cooperation are earnestly desired."
+          ],
+          "signatureLines": [
+            "With thanks,",
+            "Mawlana Mohammad Salahuddin",
+            "Superintendent/Secretary",
+            "Maizbhandar Ahmadia Emdadia Madrasah."
+          ],
+          "bottomQuote": "“If the ideals of Hazrat Gausul Azam Maizbhandari are upheld, the eyes of the people of the world will turn toward Maizbhandar Darbar Sharif in Chattogram.” ........ Osi-e-Gausul Azam (RA)"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-admission-rules",
+        "key": "admission_rules",
+        "title": {
+          "bn": "ভর্তি ও পরীক্ষা সংক্রান্ত",
+          "en": "Admission and Examination Rules"
+        },
+        "subtitle": {
+          "bn": "পুনঃ ভর্তি, নতুন ভর্তি ও ভর্তি পরীক্ষার নিয়মাবলী",
+          "en": "Re-admission, New Admission & Admission Test Rules"
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "readmissionTitle": "পুনঃ ভর্তি:",
+          "readmissionItems": [
+            "(ক) ২ কপি পাসপোর্ট ও ২ কপি স্ট্যাম্প সাইজের রঙিন ছবি (ড্রেস সহকারে)।",
+            "(খ) ফলাফল বিবরণীর ফটোকপি।",
+            "(গ) পুনঃ ভর্তি ফরমে শ্রেণি শিক্ষকের মন্তব্য।"
+          ],
+          "newAdmissionTitle": "নতুন ভর্তি:",
+          "newAdmissionItems": [
+            "(ক) ২ কপি পাসপোর্ট ও ২ কপি স্ট্যাম্প সাইজের রঙিন ছবি (ছাত্রদের মাথায় টুপি ও ছাত্রীদের মাথায় স্কার্ফ ও ওড়না সহকারে); ভর্তি হওয়ার পর ড্রেস সহকারে ২ কপি পাসপোর্ট সাইজের ছবি।",
+            "(খ) পূর্বের প্রতিষ্ঠানের ছাড়পত্র এবং ইউনিয়ন পরিষদ কর্তৃক প্রদত্ত জন্ম নিবন্ধন সনদের সত্যায়িত ফটোকপি।",
+            "(গ) নির্দিষ্ট ফরমের মাধ্যমে আবেদন করতে হবে।"
+          ],
+          "admissionTestTitle": "ভর্তি পরীক্ষার নিয়মাবলী:",
+          "admissionTestItems": [
+            "(ক) সকল শ্রেণিতে আসন শূন্য থাকা সাপেক্ষে শ্রেণি উপযোগী প্রশ্নে ভর্তি পরীক্ষার মাধ্যমে ভর্তি করা হবে।",
+            "(খ) ৬ষ্ঠ ও ৯ম শ্রেণিতে সরকারী নিয়ম মোতাবেক ভর্তি করা হবে।",
+            "(গ) বাংলা, ইংরেজী, গণিত, আরবী বিষয়ে (২০ × ৪) = ৮০ নম্বর + সাধারণ জ্ঞান ১০ নম্বর = ৯০ নম্বরের লিখিত পরীক্ষা এবং ১০ নম্বরের মৌখিক পরীক্ষাসহ মোট ১০০ নম্বরের পরীক্ষা নেওয়া হবে।",
+            "(ঘ) শিশু শ্রেণিতে মৌখিক পরীক্ষার মাধ্যমে ভর্তি করা হবে।"
+          ],
+          "bottomQuote": "“ঈমান ছাড়া এতেবা হয়না, এতেবা ছাড়া মোতাবেয়ীন হওয়া যায়না।” -সাজ্জাদানশীন আলহাজ্ব হযরত মাওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)"
+        },
+        "dataEn": {
+          "readmissionTitle": "Re-admission:",
+          "readmissionItems": [
+            "(a) 2 copies of passport-size and 2 copies of stamp-size color photographs (in uniform).",
+            "(b) Photocopy of the result sheet/transcript.",
+            "(c) Class teacher's remarks on the re-admission form."
+          ],
+          "newAdmissionTitle": "New Admission:",
+          "newAdmissionItems": [
+            "(a) 2 copies of passport-size and 2 copies of stamp-size color photographs (with a cap/topi for boys and a scarf and orna for girls); after admission, 2 copies of passport-size photographs in uniform.",
+            "(b) Transfer certificate/clearance from the previous institution and an attested photocopy of the birth registration certificate issued by the Union Parishad.",
+            "(c) Application must be submitted through the prescribed form."
+          ],
+          "admissionTestTitle": "Admission Test Rules:",
+          "admissionTestItems": [
+            "(a) Admission in all classes will be conducted through an admission test with class-appropriate questions, subject to vacant seats.",
+            "(b) Admission to Classes 6 and 9 will follow government rules.",
+            "(c) A total 100-mark exam will be held, consisting of a 90-mark written test—Bengali, English, Mathematics, and Arabic (20 × 4) = 80 marks + General Knowledge 10 marks—and a 10-mark oral test.",
+            "(d) Admission to the beginner/infant class (Shishu) will be through an oral test."
+          ],
+          "bottomQuote": "“Without Iman there is no Eteba (following); without Eteba one cannot become a Mutabai (true follower).” -Sajjadanashin Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.)"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-exam-rules",
+        "key": "exam_rules",
+        "title": {
+          "bn": "পরীক্ষা সংক্রান্ত ও মান যাচাই পদ্ধতি",
+          "en": "Examination Rules & Quality Assessment Method"
+        },
+        "subtitle": {
+          "bn": "অভীক্ষা, মান যাচাই (২৫ + ৭৫ = ১০০) ও মূল্যায়ন পদ্ধতি",
+          "en": "Class Assessments, Man Jachai (25 + 75 = 100) & Grading Criteria"
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "examRulesTitle": "পরীক্ষা সংক্রান্ত:",
+          "examRulesText": "শিক্ষার্থীদের প্রতিটি অভীক্ষায় তাদের “মান যাচাই” করা হবে এবং নম্বর দেওয়া হবে। এতে মান যাচাইয়ের জন্য ২৫ নম্বর এবং অভীক্ষার জন্য ৭৫ নম্বরসহ মোট ১০০ নম্বর থাকবে। অর্ধবার্ষিক এর পূর্বে একটি এবং বার্ষিক পরীক্ষার পূর্বে একটি অভীক্ষা অনুষ্ঠিত হবে।",
+          "qualityMethodTitle": "মান যাচাই পদ্ধতি:",
+          "qualityMethodItems": [
+            "(ক) নিয়মিত উপস্থিতি",
+            "(খ) ড্রেস পরিধান ও আচার-ব্যবহার",
+            "(গ) পরিষ্কার-পরিচ্ছন্নতা ও সহ পাঠ্যক্রমিক কার্যাবলীতে অংশগ্রহণ",
+            "(ঘ) বাড়ীর কাজ",
+            "(ঙ) মৌখিক উপস্থাপন।"
+          ],
+          "qualityMethodRaw": "(ক) নিয়মিত উপস্থিতি (খ) ড্রেস পরিধান ও আচার-ব্যবহার (গ) পরিষ্কার-পরিচ্ছন্নতা ও সহ পাঠ্যক্রমিক কার্যাবলীতে অংশগ্রহণ (ঘ) বাড়ীর কাজ (ঙ) মৌখিক উপস্থাপন।"
+        },
+        "dataEn": {
+          "examRulesTitle": "Examination Rules:",
+          "examRulesText": "Students' \"quality/performance assessment\" (Man Jachai) will be conducted and graded in each class test/assessment. It will carry a total of 100 marks: 25 marks for quality assessment and 75 marks for the test. One assessment will be held before the Half-Yearly exam and one before the Annual exam.",
+          "qualityMethodTitle": "Quality Assessment Method:",
+          "qualityMethodItems": [
+            "(a) Regular attendance",
+            "(b) Wearing uniform and conduct/behavior",
+            "(c) Cleanliness and participation in co-curricular activities",
+            "(d) Homework",
+            "(e) Oral presentation."
+          ],
+          "qualityMethodRaw": "(a) Regular attendance (b) Wearing uniform and conduct/behavior (c) Cleanliness and participation in co-curricular activities (d) Homework (e) Oral presentation."
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-marks-distribution",
+        "key": "marks_distribution",
+        "title": {
+          "bn": "নম্বর বণ্টন",
+          "en": "Marks Distribution"
+        },
+        "subtitle": {
+          "bn": "প্রথম সাময়িক ও দ্বিতীয় সাময়িক নম্বর বণ্টন কাঠামো",
+          "en": "First Term and Second Term Assessment Breakdown"
+        },
+        "verificationStatus": "pending_verification",
+        "status": "published",
+        "dataBn": {
+          "firstTermTitle": "নম্বর বণ্টন : প্রথম সাময়িক",
+          "firstTermRows": [
+            {
+              "label": "শ্রেণি অভীক্ষা",
+              "formula": "মান যাচাই ২৫ + পরীক্ষা ৭৫ = ১০০।"
+            },
+            {
+              "label": "অর্ধ বার্ষিক পরীক্ষা",
+              "formula": "শ্রেণি পরীক্ষা ২০% + অর্ধ বার্ষিক ৮০% = ১০০%"
+            }
+          ],
+          "secondTermTitle": "নম্বর বণ্টন : দ্বিতীয় সাময়িক",
+          "secondTermRows": [
+            {
+              "label": "শ্রেণি অভীক্ষা",
+              "formula": "মান যাচাই ২৫ + পরীক্ষা ৭৫ = ১০০।"
+            },
+            {
+              "label": "ইব্‌তিদায়ী নির্বাচনী",
+              "formula": "অর্ধ বার্ষিক ৩০% + নির্বাচনী ৭০% = ১০০%"
+            },
+            {
+              "label": "বার্ষিক পরীক্ষা",
+              "formula": "শ্রেণি অভীক্ষা ২০% + অর্ধ বার্ষিক ২০% বার্ষিক ৬০% = ১০০%"
+            }
+          ],
+          "bottomQuote": "“হাশরের মাঠে সর্বপ্রথম আমিই বলিব, লা ইলাহা ইল্লাল্লাহ” -হযরত গাউছুল আ’জম মাইজভাণ্ডারী (কঃ)"
+        },
+        "dataEn": {
+          "firstTermTitle": "Marks Distribution: First Term",
+          "firstTermRows": [
+            {
+              "label": "Class Assessment",
+              "formula": "Quality assessment 25 + Test 75 = 100."
+            },
+            {
+              "label": "Half-Yearly Exam",
+              "formula": "Class test 20% + Half-Yearly 80% = 100%."
+            }
+          ],
+          "secondTermTitle": "Marks Distribution: Second Term",
+          "secondTermRows": [
+            {
+              "label": "Class Assessment",
+              "formula": "Quality assessment 25 + Test 75 = 100."
+            },
+            {
+              "label": "Ebtedayee Test/Selection Exam",
+              "formula": "Half-Yearly 30% + Selection 70% = 100%."
+            },
+            {
+              "label": "Annual Exam",
+              "formula": "Class assessment 20% + Half-Yearly 20% + Annual 60% = 100%."
+            }
+          ],
+          "bottomQuote": "“On the Day of Gathering (Hashar), I will be the very first to say, La ilaha illallah.” -Hazrat Gausul Azam Maizbhandari (RA)"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-institutional-rules",
+        "key": "institutional_rules",
+        "title": {
+          "bn": "প্রাতিষ্ঠানিক নিয়মাবলী",
+          "en": "Institutional Rules"
+        },
+        "subtitle": {
+          "bn": "শিক্ষাবর্ষ, সময়সূচি, শিফ্‌ট, পোষাক, সমাবেশ ও শৃঙ্খলা",
+          "en": "Academic Year, Hours, Shifts, Uniforms, Daily Assembly & Health Policies"
+        },
+        "verificationStatus": "pending_verification",
+        "status": "published",
+        "dataBn": {
+          "rules": [
+            {
+              "heading": "ভর্তির নিয়মাবলী",
+              "text": "ভর্তির নিয়মাবলী: নির্ধারিত ভর্তি ফরমের মাধ্যমে আবেদন করতে হবে। নবাগত শিক্ষার্থীদের ভর্তি পরীক্ষার মাধ্যমে ভর্তি করা হবে।"
+            },
+            {
+              "heading": "শিক্ষাবর্ষ",
+              "text": "শিক্ষাবর্ষ: ১ জানুয়ারি থেকে ৩১ ডিসেম্বর।"
+            },
+            {
+              "heading": "অধ্যয়নের বিষয়সমূহ",
+              "text": "অধ্যয়নের বিষয়সমূহ: স্ব-স্ব শ্রেণির জন্য জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড কর্তৃক নির্ধারিত ও অনুমোদিত পুস্তক এবং প্রতিষ্ঠান নির্ধারিত পুস্তকসমূহ।"
+            },
+            {
+              "heading": "পরীক্ষা",
+              "text": "পরীক্ষা: বৎসরে অর্ধ বার্ষিক ও বার্ষিক দু’টি পরীক্ষা এবং দু’টি শ্রেণি পরীক্ষা ও নির্বাচনী পরীক্ষা অনুষ্ঠিত হবে।"
+            },
+            {
+              "heading": "মাদ্রাসার সময়",
+              "text": "মাদ্রাসার সময়: শনি-বুধ প্রতিদিন সকাল ৯:০০টা থেকে ১১:৩০টা (মর্নিং শিফ্‌ট), ১১:৩০ থেকে ৪:০০টা (ডে শিফ্‌ট)। বৃহস্পতিবার সকাল ৯:০০টা থেকে ১:৩৫ মিনিট পর্যন্ত।"
+            },
+            {
+              "heading": "মর্নিং ও ডে শিফ্‌ট",
+              "text": "মর্নিং শিফ্‌ট: শিশু ও কে.জি শ্রেণি, ডে শিফ্‌ট: প্রথম শ্রেণি থেকে দশম শ্রেণি।"
+            },
+            {
+              "heading": "পোষাক",
+              "text": "ছাত্র: সাদা পাজামা, গাঢ় সবুজ পাঞ্জাবী, সাদা টুপি, সাদা মোজা ও কালো জুতা। ছাত্রী: সাদা পাজামা, গাঢ় সবুজ কামিজ, সাদা স্কার্ফ, সাদা ওড়না, কোমরে সাদা বেল্ট, সাদা মোজা ও কালো জুতা। ছাত্রদের পাঞ্জাবীর বামপাশের পকেটে এবং ছাত্রীদের বাম বাহুতে কামিজের সাথে অবশ্যই মাদ্রাসার নির্ধারিত ব্যাজ সেলাই করে লাগাতে হবে।"
+            },
+            {
+              "heading": "প্রাত্যহিক সমাবেশ",
+              "text": "প্রাত্যহিক সমাবেশ: শিক্ষকবৃন্দের তত্ত্বাবধানে প্রাত্যহিক সমাবেশ অনুষ্ঠিত হয়। সমাবেশে নির্ধারিত পোশাক পরিধান এবং প্রতিষ্ঠানের প্রতিটি কর্মকাণ্ডে অংশগ্রহণ বাধ্যতামূলক।"
+            },
+            {
+              "heading": "সংক্রামক রোগ",
+              "text": "সংক্রামক রোগ: কোন শিক্ষার্থীর ছোঁয়াচে বা সংক্রামক রোগ থাকলে তা অবশ্যই প্রতিষ্ঠান প্রধানকে অবহিত করতে হবে। প্রয়োজনে মাদ্রাসায় আসা হতে বিরত থাকতে হবে।"
+            }
+          ],
+          "bottomQuote": "“হাশরের মাঠে সর্বপ্রথম আমিই বলিব, লা ইলাহা ইল্লাল্লাহ” -হযরত গাউছুল আ’জম মাইজভাণ্ডারী (কঃ)"
+        },
+        "dataEn": {
+          "rules": [
+            {
+              "heading": "Admission Rules",
+              "text": "Admission Rules: Applications must be submitted using the prescribed admission form. New students will be admitted through an admission test."
+            },
+            {
+              "heading": "Academic Year",
+              "text": "Academic Year: January 1 to December 31."
+            },
+            {
+              "heading": "Subjects of Study",
+              "text": "Subjects of Study: Textbooks prescribed and approved by the National Curriculum and Textbook Board (NCTB) for each respective class, along with books prescribed by the institution."
+            },
+            {
+              "heading": "Examinations",
+              "text": "Examinations: Two main exams (Half-Yearly and Annual) will be held each year, along with two class tests and selection/test exams."
+            },
+            {
+              "heading": "Madrasah Hours",
+              "text": "Madrasah Hours: Saturday–Wednesday daily from 9:00 AM to 11:30 AM (Morning Shift) and 11:30 AM to 4:00 PM (Day Shift). Thursday from 9:00 AM to 1:35 PM."
+            },
+            {
+              "heading": "Morning & Day Shift",
+              "text": "Morning Shift: Shishu and KG classes; Day Shift: Class 1 to Class 10."
+            },
+            {
+              "heading": "Uniform",
+              "text": "Boys: White pajama, dark green panjabi, white cap/topi, white socks, and black shoes. Girls: White pajama, dark green kameez, white scarf, white orna, white waist belt, white socks, and black shoes. The madrasah's prescribed badge must be stitched onto the left pocket of the panjabi for boys and onto the left sleeve of the kameez for girls."
+            },
+            {
+              "heading": "Daily Assembly",
+              "text": "Daily Assembly: Daily assembly is held under the supervision of teachers. Wearing the prescribed uniform at assembly and participating in every institutional activity is mandatory."
+            },
+            {
+              "heading": "Contagious Diseases",
+              "text": "Contagious Diseases: If any student has a contagious or infectious disease, the head of the institution must be informed, and if necessary, the student must refrain from coming to the madrasah."
+            }
+          ],
+          "bottomQuote": "“On the Day of Gathering (Hashar), I will be the very first to say, La ilaha illallah.” -Hazrat Gausul Azam Maizbhandari (RA)"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-guardian-guidelines",
+        "key": "guardian_guidelines",
+        "title": {
+          "bn": "অভিভাবক নির্দেশিকা",
+          "en": "Guardians' Information"
+        },
+        "subtitle": {
+          "bn": "অভিভাবক সমাবেশ, বৃহস্পতিবার সাক্ষাত, ছুটি, টিফিন ও অতিরিক্ত ক্লাস",
+          "en": "Guardian Assembly, Thursday Meetings, Student Leave, Tiffin & Extra Classes"
+        },
+        "verificationStatus": "pending_verification",
+        "status": "published",
+        "dataBn": {
+          "items": [
+            {
+              "heading": "অভিভাবক সমাবেশ",
+              "text": "অভিভাবক সমাবেশ: বৎসরে ৩ বার অর্থাৎ প্রতি বৎসর ভর্তির পর, প্রতি সাময়িক পরীক্ষার ফলাফল প্রকাশের দিন শিক্ষক, শিক্ষার্থী, অভিভাবক সমাবেশ অনুষ্ঠিত হবে। প্রয়োজনে পরিচালনা পরিষদের সদস্যবৃন্দও উপস্থিত থাকবেন।"
+            },
+            {
+              "heading": "অভিভাবকের সাক্ষাত",
+              "text": "অভিভাবকের সাক্ষাত: প্রত্যেক বৃহস্পতিবার শিক্ষার্থীদের পাঠোন্নয়নসহ অন্যান্য প্রয়োজনে অভিভাবকগণ ১১:০০টা হতে ১২:০০টার মধ্যে প্রতিষ্ঠান প্রধানের সাথে সাক্ষাত করতে পারবেন।"
+            },
+            {
+              "heading": "শিক্ষার্থীদের ছুটি",
+              "text": "শিক্ষার্থীদের ছুটি: প্রতিষ্ঠানের নির্ধারিত ছুটি ব্যতীত অন্যান্য ছুটির জন্য শিক্ষার্থীকে অবশ্যই অভিভাবকের স্বাক্ষর সম্বলিত আবেদন দিতে হবে এবং অভিভাবকগণ তা প্রতিষ্ঠান প্রধানকে পূর্বে মোবাইলে অবহিত করবেন। মাদ্রাসায় প্রবেশের পর কোন শিক্ষার্থী বিনা অনুমতিতে গেইটের বাইরে যেতে পারবে না।"
+            },
+            {
+              "heading": "টিফিন",
+              "text": "টিফিন: শিক্ষার্থীরা প্রতিদিন টিফিন নিয়ে আসে কিনা সেই দিকে অভিভাবক-মণ্ডলীকে লক্ষ্য রাখতে হবে, যাতে বাইরের বাসী/পঁচা খাবার না খায়।"
+            },
+            {
+              "heading": "অতিরিক্ত ক্লাস",
+              "text": "অতিরিক্ত ক্লাস: বিভিন্ন শ্রেণির দুর্বল শিক্ষার্থীদের লেখাপড়ার উন্নতির জন্য ক্লাসের বাইরে অতিরিক্ত ক্লাসের ব্যবস্থা করা হয়েছে।"
+            }
+          ],
+          "bottomQuote": "“শিশুর ধারণ ক্ষমতা অনুযায়ী তাকে শিক্ষা দেওয়া উচিৎ তবেই সে একদিন কালজয়ী বিশেষজ্ঞ হতে পারবে”"
+        },
+        "dataEn": {
+          "items": [
+            {
+              "heading": "Guardian Assembly",
+              "text": "Guardian Assembly: Held 3 times a year—after annual admission and on the result publication day of each term exam—bringing together teachers, students, and guardians. Managing committee members will also attend if needed."
+            },
+            {
+              "heading": "Guardian Meetings",
+              "text": "Guardian Meetings: Every Thursday between 11:00 AM and 12:00 PM, guardians may meet the head of the institution regarding students' academic progress and other matters."
+            },
+            {
+              "heading": "Student Leave",
+              "text": "Student Leave: For leave other than scheduled institutional holidays, the student must submit an application signed by a guardian, and guardians must inform the head of the institution by phone in advance. Once inside the madrasah, no student may leave through the gate without permission."
+            },
+            {
+              "heading": "Tiffin",
+              "text": "Tiffin: Guardians should ensure that students bring tiffin every day so they do not eat stale or spoiled food from outside."
+            },
+            {
+              "heading": "Extra Classes",
+              "text": "Extra Classes: Extra classes outside regular class hours are arranged to improve the studies of academically weaker students across classes."
+            }
+          ],
+          "bottomQuote": "“A child should be taught according to their capacity to grasp; only then can they one day become a timeless specialist.”"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-student-instructions",
+        "key": "student_instructions",
+        "title": {
+          "bn": "শিক্ষার্থীদের প্রতি নির্দেশ",
+          "en": "Instructions for Students"
+        },
+        "subtitle": {
+          "bn": "মাদ্রাসার সকল শিক্ষার্থীর জন্য পালনীয় ১২টি নির্দেশনা",
+          "en": "Twelve Essential Conduct and Academic Guidelines for Students"
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "rules": [
+            "শ্রেণি কক্ষে প্রত্যেক শিক্ষার্থীকে নির্দিষ্ট ইউনিফর্ম পরে আসতে হবে।",
+            "অত্র শিক্ষা প্রতিষ্ঠানে অধ্যয়নরত সকল শিক্ষার্থীকে প্রতিষ্ঠানের উন্নতিকল্পে এবং শৃঙ্খলা বজায় রাখার জন্য দায়িত্ববান হতে হবে।",
+            "নিয়মিত প্রতিষ্ঠানে উপস্থিত থাকতে হবে এবং শ্রেণিকক্ষের শৃঙ্খলা বজায় রাখতে হবে।",
+            "নিজ টিফিন ও পানীয় সঙ্গে আনতে হবে।",
+            "সর্বদা পরিষ্কার পরিচ্ছন্ন পোশাক পরিধান করে প্রাণবন্ত থাকতে হবে।",
+            "শ্রেণি কক্ষে টিফিনের অবশিষ্ট, পেন্সিল কাটার পর অবশিষ্টাংশ বা কোন প্রকার ছেঁড়া কাগজপত্র যেখানে সেখানে ফেলা যাবে না, শ্রেণি কক্ষের নির্ধারিত ঝুড়িতে ফেলতে হবে।",
+            "সর্বদা নিজ নিজ আসন ও শ্রেণিকক্ষসহ মাদ্রাসার পরিবেশ পরিষ্কার পরিচ্ছন্ন রাখতে হবে।",
+            "প্রতিষ্ঠানের কোন সম্পদ শিক্ষার্থী নষ্ট করলে তার ক্ষতিপূরণ দিতে হবে।",
+            "কোন শিক্ষার্থী ১ম ঘণ্টায় এবং শেষ ঘণ্টায় ক্লাসের বাইরে যেতে পারবে না। তবে অন্যান্য ঘণ্টায় শিক্ষকের অনুমতি সাপেক্ষে পর্যায়ক্রমে প্রয়োজন অনুযায়ী শ্রেণিকক্ষের বাইরে যেতে পারবে।",
+            "অকারণে কোন শিক্ষার্থী প্রতিষ্ঠানের বারান্দায় যেতে পারবে না।",
+            "কোন শিক্ষার্থী মোবাইল ফোন ও অন্যান্য অপ্রয়োজনীয় ইলেকট্রনিক দ্রব্যাদি ধাতব স্কেল, ছুরি, ব্লেড, কাচি ইত্যাদি প্রতিষ্ঠানে আনতে পারবে না।",
+            "পরীক্ষায় অসদুপায় অবলম্বন অমার্জনীয় অপরাধ হিসাবে গণ্য হবে।"
+          ],
+          "bottomQuote": "“হাশরের মাঠে সর্বপ্রথম আমিই বলিব, লা ইলাহা ইল্লাল্লাহ” -হযরত গাউছুল আ’জম মাইজভাণ্ডারী (কঃ)"
+        },
+        "dataEn": {
+          "rules": [
+            "Every student must come to the classroom wearing the prescribed uniform.",
+            "All students studying at this institution must be responsible for the institution's progress and for maintaining discipline.",
+            "Students must attend the institution regularly and maintain classroom discipline.",
+            "Students must bring their own tiffin and drinking water/beverage.",
+            "Students must always wear clean, neat clothes and stay lively.",
+            "Leftover tiffin, pencil shavings, or torn scraps of paper must not be thrown around the classroom; they must be placed in the designated bin in the classroom.",
+            "Students must always keep their own seats, classrooms, and the overall madrasah environment clean and tidy.",
+            "If a student damages any property of the institution, compensation must be paid.",
+            "No student may leave class during the first period or the last period. During other periods, students may step out of the classroom as needed, one at a time, with the teacher's permission.",
+            "No student may go to the veranda of the institution without reason.",
+            "Students are not allowed to bring mobile phones or other unnecessary electronic items, metal scales, knives, blades, scissors, etc., to the institution.",
+            "Adopting unfair means in examinations will be considered an unpardonable offense."
+          ],
+          "bottomQuote": "“On the Day of Gathering (Hashar), I will be the very first to say, La ilaha illallah.” -Hazrat Gausul Azam Maizbhandari (RA)"
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-classroom-discipline",
+        "key": "classroom_discipline",
+        "title": {
+          "bn": "শ্রেণিকক্ষের শৃঙ্খলা বিধান",
+          "en": "Classroom Discipline Rules"
+        },
+        "subtitle": {
+          "bn": "শ্রেণিকক্ষে আদব, শৃঙ্খলা ও পাঠদানের পরিবেশ সংরক্ষণ",
+          "en": "Classroom Etiquette, Punctuality, and Respectful Learning Conduct"
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "rules": [
+            "১ম ঘণ্টা বাজার ৫ মিনিট পূর্বে শিক্ষার্থীরা শ্রেণিকক্ষে প্রবেশ করে সুশৃঙ্খল ভাবে বসে থাকবে।",
+            "শিক্ষক শ্রেণিকক্ষে প্রবেশের সময় শিক্ষার্থীরা দাঁড়াবে এবং সালাম দেবে।",
+            "শিক্ষকের জন্য বরাদ্দকৃত চেয়ার শিক্ষার্থীরা ব্যবহার করতে পারবে না।",
+            "শিক্ষকের অনুমতি ছাড়া বোর্ডে কোন কিছু লেখা যাবে না।",
+            "শ্রেণিকক্ষের দেয়াল নোংরা করা যাবে না। দেয়ালে কোন কিছু লেখা যাবে না।",
+            "ব্যাগ ও বই সুন্দরভাবে বেঞ্চে সাজিয়ে রাখতে হবে।",
+            "শ্রেণি কক্ষের মেঝে নোংরা করা যাবে না। কোন কিছু খেয়ে অবশিষ্ট অংশ বা খালি প্যাকেট মেঝেতে ফেলা যাবে না, শ্রেণি কক্ষের নির্ধারিত ঝুড়িতে ফেলতে হবে।",
+            "শ্রেণিকক্ষে উচ্চস্বরে কথাবার্তা ও শোরগোল করা যাবে না।",
+            "শ্রেণিকক্ষে প্রত্যেক শিক্ষার্থী একে অপরের সঙ্গে সৌহার্দ্যমূলক আচরণ করবে এবং সুশৃঙ্খল পরিবেশ বজায় রাখবে।",
+            "ক্লাস চলাকালীন শ্রেণিকক্ষে অহেতুক কথাবার্তা ও শব্দ সৃষ্টি করে শিক্ষকের পাঠদান কর্মসূচিকে বাধাগ্রস্ত করা যাবে না।",
+            "প্রতিদিনের বাড়ীর কাজ লিখে নিতে হবে এবং যথাযথভাবে তা প্রস্তুত করে আনতে হবে।",
+            "ছুটির ঘণ্টা বাজার পর শিক্ষার্থীরা সুশৃঙ্খল ভাবে শ্রেণিকক্ষ ত্যাগ করবে।"
+          ],
+          "bottomQuote": "‘জ্ঞানার্জনের জন্য সুদূর চীন দেশ হলেও যাও’ - আল্‌-হাদীস।"
+        },
+        "dataEn": {
+          "rules": [
+            "Students must enter the classroom 5 minutes before the first bell rings and sit in an orderly manner.",
+            "When a teacher enters the classroom, students must stand up and offer Salam.",
+            "Students may not use the chair reserved for the teacher.",
+            "Nothing may be written on the board without the teacher's permission.",
+            "Classroom walls must not be dirtied, and nothing may be written on the walls.",
+            "Bags and books must be arranged neatly on the benches.",
+            "The classroom floor must not be dirtied. Food leftovers or empty packets must not be thrown on the floor; they must be put in the designated bin in the classroom.",
+            "Loud talking and noise are not allowed in the classroom.",
+            "In the classroom, every student must treat one another cordially and maintain a disciplined environment.",
+            "During class hours, students must not disrupt the teacher's lesson by unnecessary talking or making noise.",
+            "Daily homework must be noted down and brought properly completed.",
+            "After the dismissal/closing bell rings, students must leave the classroom in an orderly manner."
+          ],
+          "bottomQuote": "“Seek knowledge even if you have to go as far as China” - Al-Hadith."
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-parent-guidance",
+        "key": "parent_guidance",
+        "title": {
+          "bn": "পিতা-মাতা/অভিভাবকের প্রতি জ্ঞাতব্য",
+          "en": "Note for Parents/Guardians"
+        },
+        "subtitle": {
+          "bn": "প্রকৃত শিক্ষার দর্শন ও ১১টি অভিভাবক নির্দেশনা",
+          "en": "Philosophy of True Education & 11 Parent/Guardian Steps"
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "intro": "যে শিক্ষা আল্লাহর ভয় ও ভালবাসা জাগ্রত করে, ন্যায় ও সত্যের প্রতি অটল থেকে দেশপ্রেম ও জাতি গঠনে সাহায্য করে, পরস্পর হৃদয়তাপূর্ণ সম্পর্ক স্থাপনে অনুপ্রাণিত করে, দুনিয়া ও আখেরাতের কল্যাণে কাজ করতে উদ্বুদ্ধ করে, সে শিক্ষাই প্রকৃত শিক্ষা। পরিবার হচ্ছে সে শিক্ষার প্রকৃত সূতিকাগার। তাই শিক্ষার্থীদের তৈরী করার জন্য নিম্নলিখিত পদক্ষেপগুলো গ্রহণ করবেন।",
+          "steps": [
+            "আপনার সন্তানকে সকাল-সকাল ঘুম থেকে উঠায় অভ্যস্ত করুন। ইসলামী রীতিনীতি অনুস্মরণে অভ্যস্ত করুন।",
+            "প্রতিদিন দাঁত ব্রাশ করতে ও প্রতি সপ্তাহে হাত-পায়ের নখ কাটতে এবং পরিষ্কার পরিচ্ছন্ন থাকতে অভ্যস্ত করুন।",
+            "বাড়ীর কাজ ও প্রতিদিনের নির্দেশিত কাজ আপনার সন্তান নিয়মিত অনুস্মরণ করছে কিনা, সে ব্যাপারে আপনি ভূমিকা রাখুন।",
+            "আপনার সন্তানকে বই, খাতা, কলমসহ প্রয়োজনীয় জিনিস ও নাস্তা সেরে প্রতিষ্ঠানে আসতে অভ্যস্ত করুন।",
+            "কোন বিষয়ে অস্পষ্টতা নিরসনের জন্য যথা সময়ে শ্রেণি শিক্ষক বা কোর্স শিক্ষকের সহযোগিতা গ্রহণ করুন।",
+            "প্রতিষ্ঠান বা রাষ্ট্রবিরোধী কোন কাজে সম্পৃক্ত হওয়া থেকে বিরত রাখুন।",
+            "মাঝে মধ্যে আপনার সন্তানের সাথে উপদেশমূলক গল্প, নবী-ওলী ও মনিষীদের জীবনী আলোচনা করুন এবং পারিবারিক কিছু দায়িত্ব পালনে অভ্যস্ত করুন।",
+            "যথা সময়ে পড়ার টেবিলে বসা নিশ্চিত করুন এবং আগামী দিনের পঠিতব্য বিষয় ও বাড়ীর কাজ সম্পন্ন করতে সহযোগিতা করুন। কখনো বাড়ীর কাজ নিজে তৈরী করে দেবেন না।",
+            "ইউনিফর্ম, বই-খাতা, কলম ইত্যাদি প্রয়োজনীয় জিনিসপত্র যথা সময়ে যোগান দিন।",
+            "শ্রেণিকক্ষে মনোযোগ সহকারে শিক্ষকের পাঠ গ্রহণ করতে, বন্ধুদের সাথে উত্তম আচরণ ও সত্য কথা বলতে উৎসাহিত করুন।",
+            "শিক্ষার্থীর যাবতীয় উন্নতির জন্য শিক্ষক-অভিভাবক সমন্বয় করার চেষ্টা করুন।"
+          ],
+          "bottomQuote": "‘জ্ঞানার্জনের জন্য সুদূর চীন দেশ হলেও যাও’ - আল্‌-হাদীস।"
+        },
+        "dataEn": {
+          "intro": "True education is that which awakens the fear and love of Allah, helps build patriotism and the nation while remaining steadfast in justice and truth, inspires warm relationships with one another, and motivates working for welfare in both this world and the Hereafter. The family is the true cradle of such education. Therefore, please take the following steps to shape the students.",
+          "steps": [
+            "Habitually wake your child early in the morning, and accustom them to following Islamic customs and practices.",
+            "Accustom them to brushing their teeth daily, trimming their fingernails and toenails every week, and staying clean and tidy.",
+            "Play an active role in checking whether your child regularly follows up on homework and daily assigned tasks.",
+            "Accustom your child to coming to the institution with necessary items—books, notebooks, pens—and after having breakfast.",
+            "Seek help from the class teacher or subject teacher in due time to clear up any ambiguity on any topic.",
+            "Keep them away from involvement in any activities against the institution or the state.",
+            "Occasionally share moral/advisory stories with your child, discuss the biographies of Prophets, Awliya, and great thinkers, and accustom them to fulfilling certain family responsibilities.",
+            "Ensure they sit at the study table on time and help them complete lessons for the next day and their homework. Never do their homework for them.",
+            "Provide necessary items such as uniforms, books, notebooks, and pens in a timely manner.",
+            "Encourage them to pay attentive focus to the teacher's lessons in class, treat friends well, and speak the truth.",
+            "Try to coordinate between teachers and guardians for the overall development of the student."
+          ],
+          "bottomQuote": "“Seek knowledge even if you have to go as far as China” - Al-Hadith."
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-history-heritage",
+        "key": "history_heritage",
+        "title": {
+          "bn": "প্রতিষ্ঠানের ইতিহাস ও পরিচিতি",
+          "en": "Institutional History & Introduction"
+        },
+        "subtitle": {
+          "bn": "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা — ঐতিহ্য, আদর্শ ও পাঠদান যাত্রা",
+          "en": "Maizbhandar Ahmadia Emdadia Madrasah — Lineage, Mission, and Academic Journey"
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "paragraphs": [
+            "ইমামুল আউলিয়া হযরত গাউছুল আ’জম মাইজভাণ্ডারী মাওলানা শাহ্ ছুফী সৈয়দ আহমদ উল্লাহ (কঃ) এবং অছিয়ে গাউছুল আ’জম হযরত মাওলানা শাহ্ ছুফী সৈয়দ দেলাওর হোসাইন মাইজভাণ্ডারী (কঃ) এঁর আদর্শ, উদ্দেশ্য, ত্বরীকত, ছলছিলা, শাজরা ও জনহিতকর কার্যক্রমের ধারাবাহিকতায় সাজ্জাদানশীনে দরবারে গাউছুল আ’জম আলহাজ্ব হযরত মওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ) “মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা” প্রতিষ্ঠা করেন।",
+            "প্রতিষ্ঠালগ্ন হতে এটি ফোরকানিয়া ও ইবতেদায়ী হিসেবে চালু হলেও বর্তমানে ইহা দাখিল পর্যন্ত চালু হয়ে আসছে এবং পর্যায়ক্রমে ইহা ‘আলীয়া’ মাদ্রাসায় রূপান্তরিত করার লক্ষ্য রয়েছে।",
+            "ধর্মীয়, আধ্যাত্মিক এবং তাসাওফ ভিত্তিক শিক্ষা প্রদানের মাধ্যমে শিক্ষার্থীদেরকে আরবী, উর্দু, ফার্সী, বাংলা, ইংরেজী, গণিত, বিজ্ঞানসহ আধুনিক শিক্ষায় শিক্ষিত করে কুরআন-হাদীস, ইজমা ও কিয়াসের ভিত্তিতে বেলায়েতের প্রকৃত হাক্বীকত বিশ্ববাসীর কাছে তুলে ধরাই অত্র প্রতিষ্ঠানের মূল লক্ষ্য।"
+          ]
+        },
+        "dataEn": {
+          "paragraphs": [
+            "Following the ideals, objectives, Tariqat, Silsila, Shajra, and humanitarian works of Imamul Auliya Hazrat Gausul Azam Maizbhandari Maulana Shah Sufi Syed Ahmad Ullah (RA) and Osi-e-Gausul Azam Hazrat Maulana Shah Sufi Syed Delaor Hossain Maizbhandari (RA), Sajjadanashin of Darbar-e-Gausul Azam Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.) established Maizbhandar Ahmadia Emdadia Madrasah in Gamritala, Fatikchhari, Chattogram.",
+            "Although it began from its inception as a Furqania and Ebtedayee madrasah, it currently runs through Class 10 (Dakhil), with the founder's vision to transform it gradually into an Alia madrasah.",
+            "Its mission is to educate students in modern subjects—including Arabic, Urdu, Persian, Bengali, English, mathematics, and science—alongside religious, spiritual, and Tasawwuf-based education so they uphold the true essence of Wilayat based on the Quran, Hadith, Ijma, and Qiyas."
+          ]
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "prof-privacy-policy",
+        "key": "privacy_policy",
+        "title": {
+          "bn": "গোপনীয়তা নীতি",
+          "en": "Privacy Policy"
+        },
+        "subtitle": {
+          "bn": "শিক্ষার্থী, অভিভাবক ও আবেদনকারীর তথ্যের সুরক্ষা নীতিমালা",
+          "en": "Data Protection and Privacy Policy for Students, Guardians, and Applicants"
+        },
+        "verificationStatus": "verified",
+        "status": "published",
+        "dataBn": {
+          "paragraphs": [
+            "মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা শিক্ষার্থী, অভিভাবক, শিক্ষক এবং ভর্তি আবেদনকারীদের ব্যক্তিগত তথ্য অত্যন্ত সতর্কতা ও গোপনীয়তার সাথে সংরক্ষণ করে।",
+            "অনলাইন ভর্তি আবেদন, যোগাযোগ ফরম এবং শিক্ষা পোর্টালের মাধ্যমে সংগৃহীত তথ্য কেবল প্রাতিষ্ঠানিক ভর্তি প্রক্রিয়া, উপস্থিতি, পরীক্ষা ও ফলাফল পরিচালনা এবং প্রশাসনিক যোগাযোগের উদ্দেশ্যে ব্যবহৃত হয়।",
+            "অননুমোদিত ব্যক্তি বা তৃতীয় পক্ষের কাছে কোনো ব্যক্তিগত তথ্য সরবরাহ করা হয় না। তথ্য সংশোধন বা আপডেটের জন্য মাদ্রাসার প্রশাসনিক দপ্তরে যোগাযোগ করা যাবে।"
+          ]
+        },
+        "dataEn": {
+          "paragraphs": [
+            "Maizbhandar Ahmadia Emdadia Madrasah safeguards the personal information of students, guardians, faculty, and admission applicants with institutional care and strict access control.",
+            "Information submitted via online admission applications, contact inquiries, and academic portals is used solely for admission processing, academic records, attendance, examinations, and official communication.",
+            "Personal data is never sold or disclosed to unauthorized third parties. Guardians or staff may contact the Madrasah administrative office for verified record updates."
+          ]
+        },
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "management_members": [
+      {
+        "id": "cmb-01",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০১",
+          "en": "01"
+        },
+        "name": {
+          "bn": "আলহাজ্ব হযরত মাওলানা শাহ্ ছুফী সৈয়দ এমদাদুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)",
+          "en": "Alhaj Hazrat Maulana Shah Sufi Syed Emdadul Huq Maizbhandari (M.Z.A.)"
+        },
+        "designation": {
+          "bn": "আহ্বায়ক",
+          "en": "Convener"
+        },
+        "phone": {
+          "bn": "—",
+          "en": "—"
+        },
+        "order": 1,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-02",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০২",
+          "en": "02"
+        },
+        "name": {
+          "bn": "আলহাজ্ব শাহজাদা সৈয়দ আহমদ হোসাইন মুহাম্মদ ইরফানুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)",
+          "en": "Alhaj Shahzada Syed Ahmad Hossain Muhammad Irfanul Huq Maizbhandari (M.Z.A.)"
+        },
+        "designation": {
+          "bn": "যুগ্ম-আহ্বায়ক",
+          "en": "Joint Convener"
+        },
+        "phone": {
+          "bn": "০১৮১৬-০৩৫৫৯০",
+          "en": "01816-035590"
+        },
+        "order": 2,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-03",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০৩",
+          "en": "03"
+        },
+        "name": {
+          "bn": "জনাব শেখ মোহাম্মদ আলমগীর",
+          "en": "Mr. Sheikh Mohammad Alamgir"
+        },
+        "designation": {
+          "bn": "সদস্য-সচিব",
+          "en": "Member Secretary"
+        },
+        "phone": {
+          "bn": "০১৮২০-২৫১০২৬",
+          "en": "01820-251026"
+        },
+        "order": 3,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-04",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০৪",
+          "en": "04"
+        },
+        "name": {
+          "bn": "আলহাজ্ব মাওলানা জয়নাল আবেদীন ছিদ্দিকী",
+          "en": "Alhaj Maulana Joynal Abedin Siddiqui"
+        },
+        "designation": {
+          "bn": "সম্মানিত সদস্য",
+          "en": "Honorable Member"
+        },
+        "phone": {
+          "bn": "০১৮১৬-০৩৫৫৯১",
+          "en": "01816-035591"
+        },
+        "order": 4,
+        "active": true,
+        "hasDiscrepancy": true,
+        "verificationNote": "Spelling variant: ছিদ্দিকী (Central Board) vs সিদ্দিকী (Managing Committee).",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-05",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০৫",
+          "en": "05"
+        },
+        "name": {
+          "bn": "জনাব মেজবাউল আলম শৈবাল",
+          "en": "Mr. Mezbaul Alam Shaibal"
+        },
+        "designation": {
+          "bn": "সম্মানিত সদস্য",
+          "en": "Honorable Member"
+        },
+        "phone": {
+          "bn": "০১৮১৯-২৮৯৭১৬",
+          "en": "01819-289716"
+        },
+        "order": 5,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-06",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০৬",
+          "en": "06"
+        },
+        "name": {
+          "bn": "জনাব মাওলানা আবু জাফর ছিদ্দিকী",
+          "en": "Mr. Maulana Abu Zafar Siddiqui"
+        },
+        "designation": {
+          "bn": "সম্মানিত সদস্য",
+          "en": "Honorable Member"
+        },
+        "phone": {
+          "bn": "০১৮১৭-৭৯০৭৭০",
+          "en": "01817-790770"
+        },
+        "order": 6,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-07",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০৭",
+          "en": "07"
+        },
+        "name": {
+          "bn": "জনাব হাফেজ মাওলানা মুহাম্মদ আবু মুছা",
+          "en": "Mr. Hafez Maulana Muhammad Abu Musa"
+        },
+        "designation": {
+          "bn": "সম্মানিত সদস্য",
+          "en": "Honorable Member"
+        },
+        "phone": {
+          "bn": "০১৮১৫-৭০৪১২০",
+          "en": "01815-704120"
+        },
+        "order": 7,
+        "active": true,
+        "hasDiscrepancy": true,
+        "verificationNote": "Spacing variant: আবু মুছা (Board #07) vs আবুমুছা (Teachers #02).",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-08",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০৮",
+          "en": "08"
+        },
+        "name": {
+          "bn": "জনাব মাওলানা মুহাম্মদ আবুল মনসুর",
+          "en": "Mr. Maulana Muhammad Abul Mansur"
+        },
+        "designation": {
+          "bn": "সম্মানিত সদস্য",
+          "en": "Honorable Member"
+        },
+        "phone": {
+          "bn": "০১৮১৫-৬৬১১৯৪",
+          "en": "01815-661194"
+        },
+        "order": 8,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "cmb-09",
+        "boardType": "central_board",
+        "serial": {
+          "bn": "০৯",
+          "en": "09"
+        },
+        "name": {
+          "bn": "জনাব এ. টি. এম. মুছা মাষ্টার",
+          "en": "Mr. A. T. M. Musa Master"
+        },
+        "designation": {
+          "bn": "সম্মানিত সদস্য",
+          "en": "Honorable Member"
+        },
+        "phone": {
+          "bn": "০১৮১৯-৭৪৯৫৭১",
+          "en": "01819-749571"
+        },
+        "order": 9,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-01",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০১",
+          "en": "01"
+        },
+        "name": {
+          "bn": "আলহাজ্ব শাহজাদা সৈয়দ আহমদ হোসাইন মুহাম্মদ ইরফানুল হক মাইজভাণ্ডারী (মঃজিঃআঃ)",
+          "en": "Alhaj Shahzada Syed Ahmad Hossain Muhammad Irfanul Huq Maizbhandari (M.Z.A.)"
+        },
+        "designation": {
+          "bn": "সভাপতি",
+          "en": "President"
+        },
+        "phone": {
+          "bn": "০১৮১৬-০৩৫৫৯০",
+          "en": "01816-035590"
+        },
+        "order": 1,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-02",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০২",
+          "en": "02"
+        },
+        "name": {
+          "bn": "জনাব মাওলানা সোলায়মান সালাহউদ্দিন",
+          "en": "Mr. Maulana Solaiman Ansari"
+        },
+        "designation": {
+          "bn": "সুপার/সচিব",
+          "en": "Superintendent/Secretary"
+        },
+        "phone": {
+          "bn": "01879-968124",
+          "en": "01814-952069"
+        },
+        "order": 2,
+        "active": true,
+        "hasDiscrepancy": true,
+        "verificationNote": "Conflicting Bangla/English name and phone vs Page 5 Statement (Mawlana Mohammad Salahuddin). Preserved verbatim for verification.",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-03",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০৩",
+          "en": "03"
+        },
+        "name": {
+          "bn": "জনাব আলহাজ্ব মাওলানা জয়নাল আবেদীন সিদ্দিকী",
+          "en": "Mr. Alhaj Maulana Joynal Abedin Siddiqui"
+        },
+        "designation": {
+          "bn": "শিক্ষানুরাগী সদস্য",
+          "en": "Education-Loving Member"
+        },
+        "phone": {
+          "bn": "০১৮১৬-০৩৫৫৯১",
+          "en": "01816-035591"
+        },
+        "order": 3,
+        "active": true,
+        "hasDiscrepancy": true,
+        "verificationNote": "Spelling variant: সিদ্দিকী (Committee) vs ছিদ্দিকী (Central Board).",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-04",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০৪",
+          "en": "04"
+        },
+        "name": {
+          "bn": "জনাব মুহাম্মদ জয়নাল উদ্দিন",
+          "en": "Mr. Muhammad Joynal Uddin"
+        },
+        "designation": {
+          "bn": "দাতা সদস্য",
+          "en": "Donor Member"
+        },
+        "phone": {
+          "bn": "০১৮১৯-৩১৭১৩৭",
+          "en": "01819-317137"
+        },
+        "order": 4,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-05",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০৫",
+          "en": "05"
+        },
+        "name": {
+          "bn": "জনাব মুহাম্মদ নাজিম উদ্দিন (লিটু)",
+          "en": "Mr. Muhammad Nazim Uddin (Litu)"
+        },
+        "designation": {
+          "bn": "অভিভাবক সদস্য",
+          "en": "Guardian Member"
+        },
+        "phone": {
+          "bn": "০১৮১৫-১৪৬১২২",
+          "en": "01815-146122"
+        },
+        "order": 5,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-06",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০৬",
+          "en": "06"
+        },
+        "name": {
+          "bn": "জনাব মুহাম্মদ ইউনুছ",
+          "en": "Mr. Muhammad Yunus"
+        },
+        "designation": {
+          "bn": "অভিভাবক সদস্য",
+          "en": "Guardian Member"
+        },
+        "phone": {
+          "bn": "০১৮১৩-৯১১০১৯",
+          "en": "01813-911019"
+        },
+        "order": 6,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-07",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০৭",
+          "en": "07"
+        },
+        "name": {
+          "bn": "জনাব মুহাম্মদ শহিদুল্লাহ (দুলাল)",
+          "en": "Mr. Muhammad Shahidullah (Dulal)"
+        },
+        "designation": {
+          "bn": "অভিভাবক সদস্য",
+          "en": "Guardian Member"
+        },
+        "phone": {
+          "bn": "০১৮১৭-৭০৬০৯৫",
+          "en": "01817-706095"
+        },
+        "order": 7,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-08",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০৮",
+          "en": "08"
+        },
+        "name": {
+          "bn": "জনাব মুহাম্মদ নূরুল আবছার",
+          "en": "Mr. Muhammad Nurul Absar"
+        },
+        "designation": {
+          "bn": "অভিভাবক সদস্য",
+          "en": "Guardian Member"
+        },
+        "phone": {
+          "bn": "০১৮৪৬-০৮৯৫৯৮",
+          "en": "01846-089598"
+        },
+        "order": 8,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-09",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "০৯",
+          "en": "09"
+        },
+        "name": {
+          "bn": "জনাব মাওলানা মুহাম্মদ জালাল উদ্দিন",
+          "en": "Mr. Maulana Muhammad Jalal Uddin"
+        },
+        "designation": {
+          "bn": "শিক্ষক প্রতিনিধি",
+          "en": "Teacher Representative"
+        },
+        "phone": {
+          "bn": "০১৮১৬-০৮৭৪০৩",
+          "en": "01816-087403"
+        },
+        "order": 9,
+        "active": true,
+        "hasDiscrepancy": true,
+        "verificationNote": "Spelling variant: জালাল উদ্দিন (Committee) vs জালাল উদ্দীন (Teachers #03).",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "mmc-10",
+        "boardType": "managing_committee",
+        "serial": {
+          "bn": "১০",
+          "en": "10"
+        },
+        "name": {
+          "bn": "জনাব মুহাম্মদ গোলাম হোসাইন (বাপ্পি)",
+          "en": "Mr. Muhammad Golam Hossain (Bappi)"
+        },
+        "designation": {
+          "bn": "শিক্ষক প্রতিনিধি",
+          "en": "Teacher Representative"
+        },
+        "phone": {
+          "bn": "০১৮২৯-৭৮৩২৫৫",
+          "en": "01829-783255"
+        },
+        "order": 10,
+        "active": true,
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "teachers": [
+      {
+        "id": "tch-01",
+        "serial": {
+          "bn": "০১",
+          "en": "01"
+        },
+        "employeeId": "TCH-01",
+        "name": {
+          "bn": "মাওলানা সালাহউদ্দিন",
+          "en": "Maulana Salah Uddin"
+        },
+        "designation": {
+          "bn": "সুপার / শিক্ষক",
+          "en": "Superintendent / Teacher"
+        },
+        "qualifications": {
+          "bn": "কামিল",
+          "en": "Kamil"
+        },
+        "phone": {
+          "bn": "০১৮৭৯-৯৬৮১২৪",
+          "en": "01879-968124"
+        },
+        "email": "tch01@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [
+          "cls-dak8",
+          "cls-dak9",
+          "cls-dak10"
+        ],
+        "assignedSubjectIds": [
+          "sub-qur-101",
+          "sub-fiq-201"
+        ],
+        "order": 1,
+        "active": true,
+        "status": "active",
+        "hasDiscrepancy": true,
+        "verificationNote": "Shares phone 01879-968124 with Teacher #08 (মাওলানা সালাহ উদ্দীন).",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-02",
+        "serial": {
+          "bn": "০২",
+          "en": "02"
+        },
+        "employeeId": "TCH-02",
+        "name": {
+          "bn": "হাফেজ মাওলানা মুহাম্মদ আবুমুছা",
+          "en": "Hafez Maulana Muhammad Abu Musa"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "হিফজ ও ফাজিল",
+          "en": "Hifz & Fazil"
+        },
+        "phone": {
+          "bn": "০১৮১৫-৭০৪১২০",
+          "en": "01815-704120"
+        },
+        "email": "tch02@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [
+          "cls-ebt5"
+        ],
+        "assignedSubjectIds": [
+          "sub-qur-101"
+        ],
+        "order": 2,
+        "active": true,
+        "status": "active",
+        "hasDiscrepancy": true,
+        "verificationNote": "Spacing variant: আবুমুছা (Teachers) vs আবু মুছা (Central Board).",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-03",
+        "serial": {
+          "bn": "০৩",
+          "en": "03"
+        },
+        "employeeId": "TCH-03",
+        "name": {
+          "bn": "মাওলানা জালাল উদ্দীন",
+          "en": "Maulana Jalal Uddin"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "কামিল",
+          "en": "Kamil"
+        },
+        "phone": {
+          "bn": "০১৮১৬-০৮৭৪০৩",
+          "en": "01816-087403"
+        },
+        "email": "tch03@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [
+          "cls-dak8"
+        ],
+        "assignedSubjectIds": [
+          "sub-arb-202"
+        ],
+        "order": 3,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-04",
+        "serial": {
+          "bn": "০৪",
+          "en": "04"
+        },
+        "employeeId": "TCH-04",
+        "name": {
+          "bn": "মাওলানা ওছমান গণি",
+          "en": "Maulana Osman Gani"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "ফাজিল",
+          "en": "Fazil"
+        },
+        "phone": {
+          "bn": "০১৮১৪-৩৩৩১৩১",
+          "en": "01814-333131"
+        },
+        "email": "tch04@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 4,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-05",
+        "serial": {
+          "bn": "০৫",
+          "en": "05"
+        },
+        "employeeId": "TCH-05",
+        "name": {
+          "bn": "মুহাম্মদ ইউনুছ আলমগীর",
+          "en": "Muhammad Yunus Alamgir"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "স্নাতক",
+          "en": "Bachelor of Arts"
+        },
+        "phone": {
+          "bn": "০১৮১৫-৮১৯০৮১",
+          "en": "01815-819081"
+        },
+        "email": "tch05@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 5,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-06",
+        "serial": {
+          "bn": "০৬",
+          "en": "06"
+        },
+        "employeeId": "TCH-06",
+        "name": {
+          "bn": "মোহাম্মদ আলম",
+          "en": "Mohammad Alam"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "স্নাতক",
+          "en": "Graduate"
+        },
+        "phone": {
+          "bn": "০১৭১৪-৯১৮০১৯",
+          "en": "01714-918019"
+        },
+        "email": "tch06@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 6,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-07",
+        "serial": {
+          "bn": "০৭",
+          "en": "07"
+        },
+        "employeeId": "TCH-07",
+        "name": {
+          "bn": "গোলাম হোসাইন বাপ্পি",
+          "en": "Golam Hossain Bappi"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "স্নাতক",
+          "en": "Graduate"
+        },
+        "phone": {
+          "bn": "০১৮২৯-৭৮৩২৫৫",
+          "en": "01829-783255"
+        },
+        "email": "tch07@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [
+          "cls-dak8"
+        ],
+        "assignedSubjectIds": [
+          "sub-eng-203"
+        ],
+        "order": 7,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-08",
+        "serial": {
+          "bn": "০৮",
+          "en": "08"
+        },
+        "employeeId": "TCH-08",
+        "name": {
+          "bn": "মাওলানা সালাহ উদ্দীন",
+          "en": "Maulana Salah Uddin"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "কামিল",
+          "en": "Kamil"
+        },
+        "phone": {
+          "bn": "০১৮৭৯-৯৬৮১২৪",
+          "en": "01879-968124"
+        },
+        "email": "tch08@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 8,
+        "active": true,
+        "status": "active",
+        "hasDiscrepancy": true,
+        "verificationNote": "Duplicate candidate with Teacher #01 (মাওলানা সালাহউদ্দিন, same phone 01879-968124).",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-09",
+        "serial": {
+          "bn": "০৯",
+          "en": "09"
+        },
+        "employeeId": "TCH-09",
+        "name": {
+          "bn": "জনাব সাঈদা খানম",
+          "en": "Ms. Saida Khanom"
+        },
+        "designation": {
+          "bn": "শিক্ষিকা",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "স্নাতক",
+          "en": "Graduate"
+        },
+        "phone": {
+          "bn": "০১৭৫৯-৬০০৩১০",
+          "en": "01759-600310"
+        },
+        "email": "tch09@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [
+          "cls-shishu",
+          "cls-kg"
+        ],
+        "assignedSubjectIds": [],
+        "order": 9,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-10",
+        "serial": {
+          "bn": "১০",
+          "en": "10"
+        },
+        "employeeId": "TCH-10",
+        "name": {
+          "bn": "জনাব মোছাম্মৎ মাইমিন মারলিয়া (ইন্দোনেশিয়া)",
+          "en": "Ms. Mosammat Maimin Marlia (Indonesia)"
+        },
+        "designation": {
+          "bn": "শিক্ষিকা",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "ইসলামিক স্টাডিজ",
+          "en": "Islamic Studies"
+        },
+        "phone": {
+          "bn": "০১৮৩৭-৮৩৫৬২৯",
+          "en": "01837-835629"
+        },
+        "email": "tch10@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 10,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-11",
+        "serial": {
+          "bn": "১১",
+          "en": "11"
+        },
+        "employeeId": "TCH-11",
+        "name": {
+          "bn": "হাফেজ মাওলানা মুহাম্মদ শফিউল আজম হোসাইনী",
+          "en": "Hafez Maulana Muhammad Shafiul Azam Hussaini"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "হিফজ ও কামিল",
+          "en": "Hifz & Kamil"
+        },
+        "phone": {
+          "bn": "০১৮১২-৫৪৮৫৩২",
+          "en": "01812-548532"
+        },
+        "email": "tch11@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 11,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-12",
+        "serial": {
+          "bn": "১২",
+          "en": "12"
+        },
+        "employeeId": "TCH-12",
+        "name": {
+          "bn": "মাওলানা রফিকুল ইসলাম",
+          "en": "Maulana Rafiqul Islam"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "কামিল",
+          "en": "Kamil"
+        },
+        "phone": {
+          "bn": "০১৮৭২-৯০৫৮৮৫",
+          "en": "01872-905885"
+        },
+        "email": "tch12@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 12,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-13",
+        "serial": {
+          "bn": "১৩",
+          "en": "13"
+        },
+        "employeeId": "TCH-13",
+        "name": {
+          "bn": "মুহাম্মদ মোরশেদুল আলম",
+          "en": "Muhammad Morshedul Alam"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "স্নাতক",
+          "en": "Graduate"
+        },
+        "phone": {
+          "bn": "০১৮১৫-১৮৬০২৫",
+          "en": "01815-186025"
+        },
+        "email": "tch13@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 13,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-14",
+        "serial": {
+          "bn": "১৪",
+          "en": "14"
+        },
+        "employeeId": "TCH-14",
+        "name": {
+          "bn": "জনাব নূর বেগম",
+          "en": "Ms. Nur Begum"
+        },
+        "designation": {
+          "bn": "শিক্ষিকা",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "স্নাতক",
+          "en": "Graduate"
+        },
+        "phone": {
+          "bn": "০১৮২৪-৮৭৭২৩২",
+          "en": "01824-877232"
+        },
+        "email": "tch14@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 14,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-15",
+        "serial": {
+          "bn": "১৫",
+          "en": "15"
+        },
+        "employeeId": "TCH-15",
+        "name": {
+          "bn": "মাওলানা শাহাদত হোসাইন",
+          "en": "Maulana Shahadat Hossain"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "ফাজিল",
+          "en": "Fazil"
+        },
+        "phone": {
+          "bn": "০১৮১৫-৭২১২৩২",
+          "en": "01815-721232"
+        },
+        "email": "tch15@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 15,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-16",
+        "serial": {
+          "bn": "১৬",
+          "en": "16"
+        },
+        "employeeId": "TCH-16",
+        "name": {
+          "bn": "মাওলানা আব্দুন নবী",
+          "en": "Maulana Abdun Nabi"
+        },
+        "designation": {
+          "bn": "শিক্ষক",
+          "en": "Teacher"
+        },
+        "qualifications": {
+          "bn": "ফাজিল",
+          "en": "Fazil"
+        },
+        "phone": {
+          "bn": "০১৮১৯-৭৮৩৭৮৮",
+          "en": "01819-783788"
+        },
+        "email": "tch16@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 16,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      },
+      {
+        "id": "tch-17",
+        "serial": {
+          "bn": "১৭",
+          "en": "17"
+        },
+        "employeeId": "TCH-17",
+        "name": {
+          "bn": "ক্বারী হাফেজ জাকির হোসাইন",
+          "en": "Qari Hafez Zakir Hossain"
+        },
+        "designation": {
+          "bn": "ক্বারী ও শিক্ষক",
+          "en": "Qari & Teacher"
+        },
+        "qualifications": {
+          "bn": "হিফজ ও কিরাত",
+          "en": "Hifz & Qirat"
+        },
+        "phone": {
+          "bn": "০১৮১৫-৪৩৭৪৬৪",
+          "en": "01815-437464"
+        },
+        "email": "tch17@maizbhandarmadrasah.edu.bd",
+        "assignedClassIds": [],
+        "assignedSubjectIds": [],
+        "order": 17,
+        "active": true,
+        "status": "active",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "announcements": [
+      {
+        "id": "not-01",
+        "title": {
+          "bn": "শিক্ষাবর্ষ ও শিফ্‌ট সময়সূচি সংক্রান্ত বিজ্ঞপ্তি",
+          "en": "Academic Year & Shift Schedule Circular"
+        },
+        "body": {
+          "bn": "শিক্ষাবর্ষ ১ জানুয়ারি থেকে ৩১ ডিসেম্বর। শনি–বুধ মর্নিং শিফ্‌ট (শিশু ও কে.জি) সকাল ৯:০০–১১:৩০ এবং ডে শিফ্‌ট (প্রথম–দশম শ্রেণি) ১১:৩০–৪:০০। বৃহস্পতিবার সকাল ৯:০০–১:৩৫।",
+          "en": "Academic year runs Jan 1 to Dec 31. Sat–Wed Morning Shift (Shishu & KG) 9:00 AM–11:30 AM and Day Shift (Class 1–10) 11:30 AM–4:00 PM. Thursday 9:00 AM–1:35 PM."
+        },
+        "category": "academic",
+        "publishedAt": "2026-01-10",
+        "isPinned": true,
+        "isImportantHighlight": true,
+        "status": "published"
+      },
+      {
+        "id": "not-02",
+        "title": {
+          "bn": "প্রত্যেক বৃহস্পতিবার অভিভাবক সাক্ষাতের সময়সূচি (১১:০০–১২:০০)",
+          "en": "Weekly Thursday Guardian Consultation Hours (11:00 AM–12:00 PM)"
+        },
+        "body": {
+          "bn": "প্রত্যেক বৃহস্পতিবার শিক্ষার্থীদের পাঠোন্নয়নসহ অন্যান্য প্রয়োজনে অভিভাবকগণ ১১:০০টা হতে ১২:০০টার মধ্যে প্রতিষ্ঠান প্রধানের সাথে সাক্ষাত করতে পারবেন।",
+          "en": "Every Thursday between 11:00 AM and 12:00 PM, guardians may meet the head of the institution regarding students’ academic progress and other matters."
+        },
+        "category": "general",
+        "publishedAt": "2026-01-12",
+        "isPinned": true,
+        "isImportantHighlight": false,
+        "status": "published"
+      },
+      {
+        "id": "not-03",
+        "title": {
+          "bn": "নতুন ভর্তি ও পুনঃ ভর্তি সংক্রান্ত নির্দেশিকা",
+          "en": "New Admission & Re-admission Documentation Notice"
+        },
+        "body": {
+          "bn": "নির্ধারিত ফরমের মাধ্যমে আবেদন, জন্ম নিবন্ধন সনদের সত্যায়িত ফটোকপি, ছাড়পত্র (নতুন ভর্তির ক্ষেত্রে) এবং নির্ধারিত ড্রেস সহকারে ছবি জমা দিতে হবে।",
+          "en": "Applications must use the prescribed form with attested birth registration photocopy, transfer certificate for new admissions, and required photographs."
+        },
+        "category": "admission",
+        "publishedAt": "2026-01-14",
+        "isPinned": false,
+        "isImportantHighlight": true,
+        "status": "published"
+      },
+      {
+        "id": "not-04",
+        "title": {
+          "bn": "শ্রেণি অভীক্ষা ও “মান যাচাই” (২৫ + ৭৫ = ১০০) মূল্যায়ন",
+          "en": "Class Assessment & Man Jachai (25 + 75 = 100) Notice"
+        },
+        "body": {
+          "bn": "অর্ধবার্ষিক এর পূর্বে একটি এবং বার্ষিক পরীক্ষার পূর্বে একটি অভীক্ষা অনুষ্ঠিত হবে। প্রতিটি অভীক্ষায় মান যাচাই ২৫ এবং পরীক্ষা ৭৫ নম্বর থাকবে।",
+          "en": "One class assessment is held before Half-Yearly and one before Annual exams, carrying 25 marks for quality assessment and 75 marks for the written test."
+        },
+        "category": "exam",
+        "publishedAt": "2026-01-15",
+        "isPinned": false,
+        "isImportantHighlight": false,
+        "status": "published"
+      }
+    ],
+    "events": [
+      {
+        "id": "evt-01",
+        "slug": "guardian-assembly-annual",
+        "title": {
+          "bn": "অভিভাবক, শিক্ষক ও শিক্ষার্থী সমন্বয় সমাবেশ",
+          "en": "Annual Guardian, Teacher & Student Assembly"
+        },
+        "summary": {
+          "bn": "ভর্তির পর এবং প্রতি সাময়িক পরীক্ষার ফলাফল প্রকাশের দিন অনুষ্ঠিত সমন্বয় সমাবেশ।",
+          "en": "Tri-annual assembly uniting guardians, teachers, and students after admission and on term result days."
+        },
+        "body": {
+          "bn": "বৎসরে ৩ বার অর্থাৎ প্রতি বৎসর ভর্তির পর এবং প্রতি সাময়িক পরীক্ষার ফলাফল প্রকাশের দিন শিক্ষক, শিক্ষার্থী ও অভিভাবক সমাবেশ অনুষ্ঠিত হয়। প্রয়োজনে পরিচালনা পরিষদের সদস্যবৃন্দও উপস্থিত থাকেন।",
+          "en": "Held 3 times a year—after annual admission and on the result publication day of each term exam—bringing together teachers, students, and guardians, with managing committee members attending when needed."
+        },
+        "location": {
+          "bn": "মাদ্রাসা প্রাঙ্গণ, গামরীতলা",
+          "en": "Madrasah Courtyard, Gamritala"
+        },
+        "eventDate": "2026-02-15",
+        "eventTime": "10:30 AM",
+        "eventStatus": "upcoming",
+        "imageUrl": "",
+        "status": "published"
+      },
+      {
+        "id": "evt-02",
+        "slug": "daily-assembly-uniform-review",
+        "title": {
+          "bn": "প্রাত্যহিক সমাবেশ ও নির্ধারিত পোষাক পরিদর্শন",
+          "en": "Daily Morning Assembly & Prescribed Uniform Standard"
+        },
+        "summary": {
+          "bn": "শিক্ষকবৃন্দের তত্ত্বাবধানে প্রাত্যহিক সমাবেশ ও নির্ধারিত ব্যাজসহ ইউনিফর্ম পরিধান অনুশীলন।",
+          "en": "Teacher-supervised daily assembly upholding uniform standards and prescribed badges."
+        },
+        "body": {
+          "bn": "প্রতিদিন শিক্ষকবৃন্দের তত্ত্বাবধানে প্রাত্যহিক সমাবেশ অনুষ্ঠিত হয়। সমাবেশে নির্ধারিত পোশাক ও মাদ্রাসার ব্যাজ পরিধান এবং প্রতিষ্ঠানের প্রতিটি কর্মকাণ্ডে অংশগ্রহণ বাধ্যতামূলক।",
+          "en": "Daily assembly is held under teachers’ supervision where wearing the prescribed uniform with stitched institutional badge and full participation are mandatory."
+        },
+        "location": {
+          "bn": "সমাবেশ চত্বর",
+          "en": "Assembly Grounds"
+        },
+        "eventDate": "2026-02-01",
+        "eventTime": "09:00 AM",
+        "eventStatus": "upcoming",
+        "imageUrl": "",
+        "status": "published"
+      },
+      {
+        "id": "evt-03",
+        "slug": "extra-academic-support-circles",
+        "title": {
+          "bn": "দুর্বল শিক্ষার্থীদের জন্য বিশেষ অতিরিক্ত ক্লাস কার্যক্রম",
+          "en": "Dedicated Extra Academic Support Classes"
+        },
+        "summary": {
+          "bn": "বিভিন্ন শ্রেণির শিক্ষার্থীদের পাঠোন্নয়নের জন্য ক্লাসের বাইরে অতিরিক্ত ক্লাস ব্যবস্থা।",
+          "en": "Structured out-of-hours academic coaching to strengthen student proficiency across classes."
+        },
+        "body": {
+          "bn": "বিভিন্ন শ্রেণির দুর্বল শিক্ষার্থীদের লেখাপড়ার উন্নতির জন্য ক্লাসের বাইরে অভিজ্ঞ শিক্ষকমণ্ডলীর তত্ত্বাবধানে অতিরিক্ত ক্লাসের ব্যবস্থা করা হয়েছে।",
+          "en": "Extra classes outside regular class hours are arranged under faculty guidance to improve the studies of academically weaker students."
+        },
+        "location": {
+          "bn": "একাডেমিক ভবন, গামরীতলা",
+          "en": "Academic Building, Gamritala"
+        },
+        "eventDate": "2026-01-25",
+        "eventTime": "04:05 PM",
+        "eventStatus": "upcoming",
+        "imageUrl": "",
+        "status": "published"
+      }
+    ],
+    "news": [
+      {
+        "id": "news-01",
+        "slug": "diary-four-dimensional-coordination",
+        "title": {
+          "bn": "শিক্ষার্থী-অভিভাবক-শিক্ষক-কমিটি সমন্বয়ে “ডায়েরী” ব্যবস্থা কার্যকর",
+          "en": "Student Diary System Strengthens Four-Dimensional Coordination"
+        },
+        "summary": {
+          "bn": "প্রতিদিনের বাড়ির কাজ, উপস্থিতি, মান যাচাই এবং অভিভাবক মতামতের সমন্বিত সেতুবন্ধন হিসেবে ডায়েরী অনুসরণ।",
+          "en": "Connecting managing committee, guardians, students, and teachers through structured daily diary tracking."
+        },
+        "body": {
+          "bn": "সভাপতি ও প্রতিষ্ঠান প্রধানের নির্দেশনা অনুযায়ী মাদ্রাসার শিক্ষক, অভিভাবক ও শিক্ষার্থীর অবিচ্ছেদ্য সম্পর্কের মূল হচ্ছে “ডায়েরী”। প্রতিদিন বাড়ির কাজ লিখে নেওয়া এবং অভিভাবকের স্বাক্ষর ও অভিমতের মাধ্যমে সুশৃঙ্খল শিক্ষাব্যবস্থা বজায় রাখা হয়।",
+          "en": "As emphasized by both the President and the Head of Institution, the Student Diary serves as the essential link among teachers, guardians, and students to track daily homework, conduct, and academic growth."
+        },
+        "category": {
+          "bn": "একাডেমিক",
+          "en": "Academic"
+        },
+        "author": "Administrative Desk",
+        "publishedAt": "2026-01-12",
+        "imageUrl": "",
+        "isFeatured": true,
+        "status": "published"
+      },
+      {
+        "id": "news-02",
+        "slug": "man-jachai-quality-assessment",
+        "title": {
+          "bn": "অভীক্ষায় ২৫ নম্বরের “মান যাচাই” ও ৭৫ নম্বরের পরীক্ষা পদ্ধতি বাস্তবায়ন",
+          "en": "Quality Assessment (Man Jachai) Grading Active Across Class Tests"
+        },
+        "summary": {
+          "bn": "নিয়মিত উপস্থিতি, পোশাক-আচরণ, পরিচ্ছন্নতা, বাড়ির কাজ ও মৌখিক উপস্থাপনার ওপর ভিত্তি করে সার্বিক মূল্যায়ন।",
+          "en": "Evaluating attendance, uniform conduct, cleanliness, homework, and oral presentation alongside written exams."
+        },
+        "body": {
+          "bn": "অর্ধবার্ষিক ও বার্ষিক পরীক্ষার পূর্বে অনুষ্ঠিত শ্রেণি অভীক্ষাগুলোতে ২৫ নম্বরের মান যাচাই এবং ৭৫ নম্বরের লিখিত পরীক্ষা মিলিয়ে মোট ১০০ নম্বরে শিক্ষার্থীদের সার্বিক উন্নতি মূল্যায়ন করা হয়।",
+          "en": "Each pre-term assessment combines 25 marks of structured character and participation evaluation (Man Jachai) with 75 written test marks."
+        },
+        "category": {
+          "bn": "পরীক্ষা",
+          "en": "Examination"
+        },
+        "author": "Academic Council",
+        "publishedAt": "2026-01-14",
+        "imageUrl": "",
+        "isFeatured": false,
+        "status": "published"
+      }
+    ],
+    "gallery": [
+      {
+        "id": "gal-01",
+        "title": {
+          "bn": "মাইজভাণ্ডার মাদ্রাসা প্রাঙ্গণ",
+          "en": "Maizbhandar Madrasah Courtyard"
+        },
+        "caption": {
+          "bn": "গামরীতলা, ফটিকছড়ি, চট্টগ্রাম — অফিসিয়াল আলোকচিত্র মিডিয়া লাইব্রেরি থেকে যুক্ত করুন",
+          "en": "Gamritala, Fatikchhari, Chattogram — Upload official campus photograph via Admin Media Library"
+        },
+        "category": "campus",
+        "imageUrl": "",
+        "capturedAt": "2026-01-05",
+        "status": "published",
+        "order": 1
+      },
+      {
+        "id": "gal-02",
+        "title": {
+          "bn": "পাঠাগার ও কিতাব অধ্যয়ন কক্ষ",
+          "en": "Library & Study Hall"
+        },
+        "caption": {
+          "bn": "কুরআন, হাদীস ও এনসিটিবি পাঠ্যপুস্তক অধ্যয়ন — অফিসিয়াল আলোকচিত্রের জন্য নির্ধারিত",
+          "en": "Quiet reading environment for classical texts and curriculum — Ready for official photograph"
+        },
+        "category": "academics",
+        "imageUrl": "",
+        "capturedAt": "2026-01-08",
+        "status": "published",
+        "order": 2
+      },
+      {
+        "id": "gal-03",
+        "title": {
+          "bn": "নামাজঘর ও ইবাদত প্রাঙ্গণ",
+          "en": "Prayer Hall & Spiritual Space"
+        },
+        "caption": {
+          "bn": "জামাতে নামাজ ও তাজকিয়া অনুশীলন — অফিসিয়াল আলোকচিত্রের জন্য নির্ধারিত",
+          "en": "Dedicated space for congregational prayer and spiritual reflection — Ready for official photograph"
+        },
+        "category": "prayer",
+        "imageUrl": "",
+        "capturedAt": "2026-01-10",
+        "status": "published",
+        "order": 3
+      },
+      {
+        "id": "gal-04",
+        "title": {
+          "bn": "শ্রেণিকক্ষে পাঠদান ও শৃঙ্খলা",
+          "en": "Classroom Instruction & Dialogue"
+        },
+        "caption": {
+          "bn": "শিক্ষকমণ্ডলীর তত্ত্বাবধানে শ্রেণি পাঠদান — অফিসিয়াল আলোকচিত্রের জন্য নির্ধারিত",
+          "en": "Guided classroom instruction and mentorship — Ready for official photograph"
+        },
+        "category": "academics",
+        "imageUrl": "",
+        "capturedAt": "2026-01-12",
+        "status": "published",
+        "order": 4
+      }
+    ],
+    "verification_items": [
+      {
+        "id": "ver-01",
+        "issueCode": "DISCREPANCY-01",
+        "sourcePages": "Page 2 (Managing Committee #02) vs. Page 5 (Head of Institution Statement)",
+        "moduleKey": "management_members / head_statement",
+        "title": {
+          "bn": "সুপার/সচিবের নাম ও মোবাইল নম্বরের পার্থক্য (পৃষ্ঠা ২ বনাম পৃষ্ঠা ৫)",
+          "en": "Superintendent / Secretary Name & Phone Conflict (Page 2 vs. Page 5)"
+        },
+        "description": {
+          "bn": "মাদ্রাসা পরিচালনা কমিটির ০২ নং সদস্যের বাংলা ও ইংরেজি নাম এবং মোবাইল নম্বর ভিন্ন। পাশাপাশি ৫ নং পৃষ্ঠায় প্রতিষ্ঠান প্রধানের বক্তব্যে ভিন্ন নাম ব্যবহৃত হয়েছে। সবগুলো মূল পাঠ অবিকৃত রেখে যাচাইয়ের জন্য সংরক্ষিত আছে।",
+          "en": "Managing Committee entry #02 lists differing Bangla and English names and mobile numbers, and Page 5 uses a distinct full name variant. All original entries are preserved verbatim pending official verification."
+        },
+        "originalValues": [
+          {
+            "label": "Page 2 Committee #02 (Bangla)",
+            "valueBn": "জনাব মাওলানা সোলায়মান সালাহউদ্দিন · 01879-968124"
+          },
+          {
+            "label": "Page 2 Committee #02 (English)",
+            "valueEn": "Mr. Maulana Solaiman Ansari · 01814-952069"
+          },
+          {
+            "label": "Page 5 Head of Institution Statement",
+            "valueBn": "মাওলানা মুহাম্মদ সালাহউদ্দিন",
+            "valueEn": "Mawlana Mohammad Salahuddin"
+          }
+        ],
+        "status": "pending_verification"
+      },
+      {
+        "id": "ver-02",
+        "issueCode": "DISCREPANCY-02",
+        "sourcePages": "Page 8 (Teachers Directory #01 vs #08)",
+        "moduleKey": "teachers",
+        "title": {
+          "bn": "শিক্ষক তালিকায় ০১ ও ০৮ নং এন্ট্রির পুনরাবৃত্তি যাচাই",
+          "en": "Duplicate Teacher Record Candidate (#01 vs. #08)"
+        },
+        "description": {
+          "bn": "শিক্ষক পরিচিতির ০১ নং (মাওলানা সালাহউদ্দিন) এবং ০৮ নং (মাওলানা সালাহ উদ্দীন) উভয় এন্ট্রিতে একই মোবাইল নম্বর (০১৮৭৯-৯৬৮১২৪) এবং ইংরেজিতে একই নাম \"Maulana Salah Uddin\" রয়েছে।",
+          "en": "Teachers Directory #01 (মাওলানা সালাহউদ্দিন) and #08 (মাওলানা সালাহ উদ্দীন) share the exact mobile number (01879-968124) and identical English spelling \"Maulana Salah Uddin\". Confirm whether #08 should remain or be merged."
+        },
+        "originalValues": [
+          {
+            "label": "Teacher #01",
+            "valueBn": "মাওলানা সালাহউদ্দিন · ০১৮৭৯-৯৬৮১২৪",
+            "valueEn": "Maulana Salah Uddin · 01879-968124"
+          },
+          {
+            "label": "Teacher #08",
+            "valueBn": "মাওলানা সালাহ উদ্দীন · ০১৮৭৯-৯৬৮১২৪",
+            "valueEn": "Maulana Salah Uddin · 01879-968124"
+          }
+        ],
+        "status": "pending_verification"
+      },
+      {
+        "id": "ver-03",
+        "issueCode": "DISCREPANCY-03",
+        "sourcePages": "Pages 1, 2, 3, 5, 8",
+        "moduleKey": "management_members / teachers",
+        "title": {
+          "bn": "বিভিন্ন তালিকায় নামের বানান ও স্পেসিং ভিন্নতা",
+          "en": "Cross-Board Transliteration & Spelling Variations"
+        },
+        "description": {
+          "bn": "ছিদ্দিকী/সিদ্দিকী, আবু মুছা/আবুমুছা, জালাল উদ্দিন/জালাল উদ্দীন, এবং মওলানা/মাওলানা ও মাদ্রাসা/মাদরাসা বানানের ভিন্নতা মূল ডায়েরি অনুযায়ী অপরিবর্তিত রাখা হয়েছে।",
+          "en": "Minor spelling and spacing variations appear across boards and directories (e.g., ছিদ্দিকী vs সিদ্দিকী on 01816-035591; আবু মুছা vs আবুমুছা on 01815-704120; জালাল উদ্দিন vs জালাল উদ্দীন on 01816-087403; মওলানা vs মাওলানা)."
+        },
+        "originalValues": [
+          {
+            "label": "01816-035591",
+            "valueBn": "জয়নাল আবেদীন ছিদ্দিকী (Board) vs সিদ্দিকী (Committee)"
+          },
+          {
+            "label": "01815-704120",
+            "valueBn": "মুহাম্মদ আবু মুছা (Board) vs আবুমুছা (Teachers)"
+          },
+          {
+            "label": "01816-087403",
+            "valueBn": "জালাল উদ্দিন (Committee) vs জালাল উদ্দীন (Teachers)"
+          }
+        ],
+        "status": "pending_verification"
+      },
+      {
+        "id": "ver-04",
+        "issueCode": "DISCREPANCY-04",
+        "sourcePages": "Page 7 (Marks Distribution & Madrasah Hours) & Page 8",
+        "moduleKey": "marks_distribution / institutional_rules",
+        "title": {
+          "bn": "বার্ষিক পরীক্ষার বাংলা সূত্রে \"+\" চিহ্ন ও বৃহস্পতিবারের শিফ্‌ট সময়",
+          "en": "Bangla Annual Marks Formula \"+\" Omission & Thursday Shift Split"
+        },
+        "description": {
+          "bn": "৭নং পৃষ্ঠার বার্ষিক পরীক্ষার বাংলা সূত্রে \"২০% বার্ষিক ৬০%\"-এর মাঝে \"+\" চিহ্নটি অনুপস্থিত (ইংরেজিতে \"+\" রয়েছে)। এছাড়া বৃহস্পতিবার সকাল ৯:০০–১:৩৫ সময়সূচিতে মর্নিং/ডে শিফ্‌ট বিভাজন স্পষ্ট করার প্রয়োজন আছে।",
+          "en": "Page 7 Annual Exam Bangla text reads \"শ্রেণি অভীক্ষা ২০% + অর্ধ বার্ষিক ২০% বার্ষিক ৬০% = ১০০%\" (omitting \"+\" before বার্ষিক ৬০%). Thursday hours (9:00 AM–1:35 PM) do not explicitly separate Morning vs. Day shift dismissal."
+        },
+        "originalValues": [
+          {
+            "label": "Annual Exam Formula",
+            "valueBn": "শ্রেণি অভীক্ষা ২০% + অর্ধ বার্ষিক ২০% বার্ষিক ৬০% = ১০০%",
+            "valueEn": "Class assessment 20% + Half-Yearly 20% + Annual 60% = 100%"
+          }
+        ],
+        "status": "pending_verification"
+      },
+      {
+        "id": "ver-05",
+        "issueCode": "DISCREPANCY-05",
+        "sourcePages": "Page 8 Bottom Quote",
+        "moduleKey": "guardian_guidelines",
+        "title": {
+          "bn": "৮নং পৃষ্ঠার উদ্ধৃতির উৎস/বক্তার নাম অনুপস্থিত",
+          "en": "Unattributed Quote on Page 8"
+        },
+        "description": {
+          "bn": "“শিশুর ধারণ ক্ষমতা অনুযায়ী তাকে শিক্ষা দেওয়া উচিৎ তবেই সে একদিন কালজয়ী বিশেষজ্ঞ হতে পারবে” — মূল পুস্তিকায় এই উদ্ধৃতির বক্তা বা উৎস উল্লেখ নেই।",
+          "en": "Page 8 bottom quote (\"A child should be taught according to their capacity to grasp...\") does not specify an attribution or source in the original booklet."
+        },
+        "originalValues": [
+          {
+            "label": "Page 8 Quote",
+            "valueBn": "“শিশুর ধারণ ক্ষমতা অনুযায়ী তাকে শিক্ষা দেওয়া উচিৎ তবেই সে একদিন কালজয়ী বিশেষজ্ঞ হতে পারবে”"
+          }
+        ],
+        "status": "pending_verification"
+      },
+      {
+        "id": "ver-06",
+        "issueCode": "ASSETS-MISSING-06",
+        "sourcePages": "All 11 Pages (Branding & Leadership Media)",
+        "moduleKey": "site_settings / media",
+        "title": {
+          "bn": "অফিশিয়াল লোগো, ফ্যাভিকন, ইমেইল, সোশ্যাল লিংক ও পোর্ট্রেট ছবি আপলোড বাকি",
+          "en": "Official Logo, Favicon, Email, Social Links & Leadership Portraits Required"
+        },
+        "description": {
+          "bn": "মূল পুস্তিকায় প্রতিষ্ঠানের অফিশিয়াল লোগো, ফ্যাভিকন, অফিশিয়াল ইমেইল ঠিকানা, সোশ্যাল মিডিয়া লিংক এবং পর্ষদ/শিক্ষকদের আসল ছবি সংযুক্ত ছিল না। সুপার অ্যাডমিন সিএমএস থেকে এগুলো আপলোড ও কনফিগার করা যাবে।",
+          "en": "Official crest/logo graphics, favicon, official email address, social links, establishment year, and portraits for Founder, President, Superintendent, Board Members, and Teachers are absent from the source booklet and ready for Admin upload."
+        },
+        "originalValues": [
+          {
+            "label": "Branding & Media",
+            "valueEn": "Configurable in Website Identity & Media Library"
+          }
+        ],
+        "status": "pending_verification"
+      }
+    ],
+    "revisions": [],
+    "audit_logs": [],
+    "bootstrap_locks": [],
+    "students": [
+      {
+        "id": "stu-01",
+        "studentCode": "MAEM-2026-001",
+        "name": "Muhammad Tarequl Islam",
+        "nameBn": "মুহাম্মদ তারেকুল ইসলাম",
+        "gender": "male",
+        "dateOfBirth": "2013-04-12",
+        "classId": "cls-dak8",
+        "sectionId": "sec-dak8-a",
+        "sessionId": "sess-2026",
+        "rollNumber": "01",
+        "guardianId": "grd-01",
+        "guardianName": "Muhammad Nazim Uddin (Litu)",
+        "guardianPhone": "01815-146122",
+        "address": "Fatikchhari, Chattogram",
+        "admissionDate": "2026-01-05",
+        "status": "active"
+      }
+    ],
+    "guardians": [
+      {
+        "id": "grd-01",
+        "name": "Muhammad Nazim Uddin (Litu)",
+        "nameBn": "জনাব মুহাম্মদ নাজিম উদ্দিন (লিটু)",
+        "relation": "Father",
+        "phone": "01815-146122",
+        "email": "guardian@maizbhandarmadrasah.edu.bd",
+        "address": "Fatikchhari, Chattogram",
+        "studentIds": [
+          "stu-01"
+        ],
+        "status": "active"
+      }
+    ],
+    "academic_sessions": [
+      {
+        "id": "sess-2026",
+        "name": "Academic Year 2026",
+        "year": "2026",
+        "isActive": true,
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31"
+      }
+    ],
+    "classes": [
+      {
+        "id": "cls-shishu",
+        "name": "Shishu",
+        "nameBn": "শিশু শ্রেণি",
+        "level": "Morning Shift",
+        "shift": "morning",
+        "order": 1
+      },
+      {
+        "id": "cls-kg",
+        "name": "KG",
+        "nameBn": "কে.জি শ্রেণি",
+        "level": "Morning Shift",
+        "shift": "morning",
+        "order": 2
+      },
+      {
+        "id": "cls-ebt5",
+        "name": "Ebtedayee Class 5",
+        "nameBn": "ইবতেদায়ী ৫ম শ্রেণি",
+        "level": "Day Shift",
+        "shift": "day",
+        "order": 3
+      },
+      {
+        "id": "cls-dak8",
+        "name": "Dakhil Class 8",
+        "nameBn": "দাখিল ৮ম শ্রেণি",
+        "level": "Day Shift",
+        "shift": "day",
+        "order": 4
+      },
+      {
+        "id": "cls-dak9",
+        "name": "Dakhil Class 9",
+        "nameBn": "দাখিল ৯ম শ্রেণি",
+        "level": "Day Shift",
+        "shift": "day",
+        "order": 5
+      },
+      {
+        "id": "cls-dak10",
+        "name": "Dakhil Class 10",
+        "nameBn": "দাখিল ১০ম শ্রেণি",
+        "level": "Day Shift",
+        "shift": "day",
+        "order": 6
+      }
+    ],
+    "sections": [
+      {
+        "id": "sec-shishu-a",
+        "classId": "cls-shishu",
+        "name": "Section A",
+        "capacity": 35
+      },
+      {
+        "id": "sec-kg-a",
+        "classId": "cls-kg",
+        "name": "Section A",
+        "capacity": 35
+      },
+      {
+        "id": "sec-ebt5-a",
+        "classId": "cls-ebt5",
+        "name": "Section A",
+        "capacity": 40
+      },
+      {
+        "id": "sec-dak8-a",
+        "classId": "cls-dak8",
+        "name": "Section A",
+        "capacity": 45
+      }
+    ],
+    "subjects": [
+      {
+        "id": "sub-qur-101",
+        "code": "QUR-101",
+        "name": "Al-Quran & Tajweed",
+        "nameBn": "আল-কুরআন ও তাজভীদ",
+        "classId": "cls-ebt5",
+        "teacherId": "tch-02",
+        "fullMarks": 100,
+        "passMarks": 33
+      },
+      {
+        "id": "sub-fiq-201",
+        "code": "FIQ-201",
+        "name": "Aqaid & Fiqh",
+        "nameBn": "আকাইদ ও ফিকহ",
+        "classId": "cls-dak8",
+        "teacherId": "tch-01",
+        "fullMarks": 100,
+        "passMarks": 33
+      },
+      {
+        "id": "sub-arb-202",
+        "code": "ARB-202",
+        "name": "Arabic Literature",
+        "nameBn": "আরবী সাহিত্য",
+        "classId": "cls-dak8",
+        "teacherId": "tch-03",
+        "fullMarks": 100,
+        "passMarks": 33
+      },
+      {
+        "id": "sub-eng-203",
+        "code": "ENG-203",
+        "name": "English & Composition",
+        "nameBn": "ইংরেজী",
+        "classId": "cls-dak8",
+        "teacherId": "tch-07",
+        "fullMarks": 100,
+        "passMarks": 33
+      }
+    ],
+    "attendance": [
+      {
+        "id": "att-init-01",
+        "date": "2026-01-15",
+        "sessionId": "sess-2026",
+        "classId": "cls-dak8",
+        "sectionId": "sec-dak8-a",
+        "studentId": "stu-01",
+        "status": "present",
+        "recordedBy": "system-seed",
+        "updatedAt": "2026-01-15T06:00:00.000Z"
+      }
+    ],
+    "examinations": [
+      {
+        "id": "exam-half-2026",
+        "title": "Half-Yearly Examination 2026",
+        "titleBn": "অর্ধ বার্ষিক পরীক্ষা ২০২৬",
+        "sessionId": "sess-2026",
+        "classId": "cls-dak8",
+        "examDate": "2026-06-15",
+        "status": "upcoming"
+      }
+    ],
+    "marks": [],
+    "admissions": [],
+    "programs": [
+      {
+        "id": "prog-shishu-kg",
+        "slug": "shishu-kg",
+        "title": {
+          "bn": "শিশু ও কে.জি শ্রেণি (মর্নিং শিফ্‌ট)",
+          "en": "Shishu & KG Division (Morning Shift)"
+        },
+        "subtitle": {
+          "bn": "প্রাথমিক ভিত্তি · মৌখিক ভর্তি পরীক্ষা",
+          "en": "Foundational Stage · Oral Admission"
+        },
+        "duration": {
+          "bn": "২ বছর মেয়াদি",
+          "en": "2 Years"
+        },
+        "shift": {
+          "bn": "সকাল ৯:০০ – ১১:৩০ (শনি–বুধ)",
+          "en": "9:00 AM – 11:30 AM (Sat–Wed)"
+        },
+        "description": {
+          "bn": "শিশুদের ধারণ ক্ষমতা অনুযায়ী নূরানী কায়েদা, আরবি ও বাংলা-ইংরেজি বর্ণমালা, আদব-আখলাক এবং ইসলামী রীতিনীতির আনন্দময় বুনিয়াদ তৈরি।",
+          "en": "Age-appropriate foundational literacy in Quranic recitation, Arabic, Bengali, English, and Islamic etiquette tailored to each child’s capacity."
+        },
+        "curriculum": [
+          {
+            "bn": "কায়দা ও আমপারা তিলাওয়াত",
+            "en": "Quranic Qaida & Ampara Recitation"
+          },
+          {
+            "bn": "বাংলা, ইংরেজি ও প্রাথমিক গণিত",
+            "en": "Bengali, English & Foundational Mathematics"
+          },
+          {
+            "bn": "দৈনন্দিন দোয়া, আদব ও পরিচ্ছন্নতা অনুশীলন",
+            "en": "Daily Duas, Adab & Hygiene Habits"
+          }
+        ],
+        "imageUrl": "",
+        "order": 1,
+        "isPublished": true
+      },
+      {
+        "id": "prog-ebtedayee",
+        "slug": "ebtedayee",
+        "title": {
+          "bn": "ইবতেদায়ী বিভাগ (প্রথম – পঞ্চম শ্রেণি)",
+          "en": "Ebtedayee Division (Classes 1 – 5)"
+        },
+        "subtitle": {
+          "bn": "ডে শিফ্‌ট · এনসিটিবি ও মাদ্রাসা পাঠ্যক্রম",
+          "en": "Day Shift · NCTB & Institutional Curriculum"
+        },
+        "duration": {
+          "bn": "৫ বছর মেয়াদি",
+          "en": "5 Years"
+        },
+        "shift": {
+          "bn": "সকাল ১১:৩০ – বিকাল ৪:০০ (শনি–বুধ)",
+          "en": "11:30 AM – 4:00 PM (Sat–Wed)"
+        },
+        "description": {
+          "bn": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) অনুমোদিত পুস্তক ও প্রতিষ্ঠান নির্ধারিত কিতাবসমূহের সমন্বয়ে কুরআন, ফিকহ, আরবী, বাংলা, ইংরেজী, গণিত ও বিজ্ঞান শিক্ষা।",
+          "en": "Structured primary scholarship uniting NCTB textbooks with institutional Arabic, Quran, Fiqh, Bengali, English, mathematics, and science."
+        },
+        "curriculum": [
+          {
+            "bn": "আল-কুরআন মাজীদ ও তাজভীদ",
+            "en": "Al-Quran & Tajweed"
+          },
+          {
+            "bn": "আকাইদ, ফিকহ ও আরবী ভাষা",
+            "en": "Aqaid, Fiqh & Arabic Language"
+          },
+          {
+            "bn": "বাংলা, ইংরেজী, গণিত ও বিজ্ঞান",
+            "en": "Bengali, English, Mathematics & Science"
+          }
+        ],
+        "imageUrl": "",
+        "order": 2,
+        "isPublished": true
+      },
+      {
+        "id": "prog-dakhil",
+        "slug": "dakhil",
+        "title": {
+          "bn": "দাখিল বিভাগ (ষষ্ঠ – দশম শ্রেণি)",
+          "en": "Dakhil Division (Classes 6 – 10)"
+        },
+        "subtitle": {
+          "bn": "ডে শিফ্‌ট · ৬ষ্ঠ ও ৯ম শ্রেণিতে সরকারি নিয়ম অনুসরণ",
+          "en": "Day Shift · Government Rules for Classes 6 & 9"
+        },
+        "duration": {
+          "bn": "৫ বছর মেয়াদি",
+          "en": "5 Years"
+        },
+        "shift": {
+          "bn": "সকাল ১১:৩০ – বিকাল ৪:০০ (শনি–বুধ)",
+          "en": "11:30 AM – 4:00 PM (Sat–Wed)"
+        },
+        "description": {
+          "bn": "কুরআন-হাদীস, ইজমা, কিয়াস ও তাসাওফ ভিত্তিক শিক্ষার পাশাপাশি আরবী, উর্দু, ফার্সী, বাংলা, ইংরেজী, গণিত ও বিজ্ঞানসহ পূর্ণাঙ্গ মাধ্যমিক মানের দাখিল পাঠদান।",
+          "en": "Comprehensive secondary Dakhil scholarship in Quran, Hadith, Ijma, Qiyas, Tasawwuf, Arabic, Urdu, Persian, Bengali, English, mathematics, and science."
+        },
+        "curriculum": [
+          {
+            "bn": "কুরআন মাজীদ, হাদীস ও উসুলে ফিকহ",
+            "en": "Quran, Hadith & Usul al-Fiqh"
+          },
+          {
+            "bn": "আরবী, উর্দু ও ফার্সী সাহিত্য",
+            "en": "Arabic, Urdu & Persian Studies"
+          },
+          {
+            "bn": "সাধারণ গণিত, বিজ্ঞান, বাংলা ও ইংরেজী",
+            "en": "Mathematics, Science, Bengali & English"
+          }
+        ],
+        "imageUrl": "",
+        "order": 3,
+        "isPublished": true
+      },
+      {
+        "id": "prog-furqania-alia",
+        "slug": "furqania-alia-vision",
+        "title": {
+          "bn": "ফোরকানিয়া ও ভবিষ্যৎ আলিয়া রূপরেখা",
+          "en": "Furqania & Future Alia Progression"
+        },
+        "subtitle": {
+          "bn": "প্রতিষ্ঠাতার আদর্শ ও লক্ষ্য",
+          "en": "Founder's Long-Term Academic Vision"
+        },
+        "duration": {
+          "bn": "ধারাবাহিক উন্নয়ন পরিকল্পনা",
+          "en": "Progressive Academic Roadmap"
+        },
+        "shift": {
+          "bn": "নিয়মিত ও অতিরিক্ত ক্লাস সহায়তা",
+          "en": "Regular & Extra Support Classes"
+        },
+        "description": {
+          "bn": "প্রতিষ্ঠালগ্ন হতে ফোরকানিয়া ও ইবতেদায়ী থেকে বর্তমানে দাখিল পর্যন্ত সম্প্রসারিত এবং পর্যায়ক্রমে ‘আলীয়া’ মাদ্রাসায় রূপান্তরিত করার লক্ষ্যে পরিচালিত।",
+          "en": "Expanding from its founding Furqania and Ebtedayee origins through active Dakhil classes toward gradual transformation into a full Alia madrasah."
+        },
+        "curriculum": [
+          {
+            "bn": "দুর্বল শিক্ষার্থীদের জন্য ক্লাসের বাইরে অতিরিক্ত ক্লাস",
+            "en": "Dedicated extra classes outside regular hours for weaker students"
+          },
+          {
+            "bn": "অভিভাবক-শিক্ষক-শিক্ষার্থী-কমিটি চতুর্মাত্রিক ডায়েরী সমন্বয়",
+            "en": "Diary-based four-dimensional progress coordination"
+          },
+          {
+            "bn": "পর্যায়ক্রমে আলিয়া স্তরে উন্নীতকরণ প্রস্তুতি",
+            "en": "Phased institutional preparation for Alia level"
+          }
+        ],
+        "imageUrl": "",
+        "order": 4,
+        "isPublished": true
+      }
+    ],
+    "inquiries": []
+  }
+}

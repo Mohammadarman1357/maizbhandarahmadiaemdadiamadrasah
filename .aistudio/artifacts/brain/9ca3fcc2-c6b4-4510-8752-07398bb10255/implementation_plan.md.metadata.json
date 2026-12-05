@@ -1,0 +1,6 @@
+{
+  "summary": "Final refined implementation plan for Maizbhandar Ahmadia Emdadia Madrasah preserving React 19/Vite 8/TypeScript/Tailwind v4/Express/MongoDB Atlas, clarifying Better Auth atomic Super Admin bootstrap, RBAC & server-side enforcement, defining /bn as the default homepage with / redirecting to /bn, ensuring 100% verbatim 11-page seeding with non-destructive Verification Queue tracking, and guaranteeing independent Bangla and English CMS editing across all institutional modules.",
+  "updatedAt": "2026-12-04T11:08:54.703930531Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
