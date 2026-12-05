@@ -33,7 +33,7 @@ Set these environment variables in the Vercel project:
 - `BETTER_AUTH_URL` or `APP_URL` (required for production): the canonical HTTPS
   site origin, such as `https://example.com`. Setting both to the same origin
   also keeps authentication and SEO URLs consistent.
-- `MONGODB_DB_NAME` (optional): defaults to `maizbhandar_madrasah`.
+- `MONGODB_DB_NAME` (optional): defaults to `emdadiamadrasahdb`.
 - `SUPER_ADMIN` and `SUPER_ADMIN_PASSWORD` (optional): used to provision the
   environment Super Admin only when that email does not already exist. Existing
   users, credentials, roles, and collections are not reset.
