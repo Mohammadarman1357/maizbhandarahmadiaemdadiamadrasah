@@ -96,22 +96,24 @@ async function calculateConfiguredGrade(
     : { grade: 'F', gpa: 0 };
 }
 
-function sanitizeUnknownStringsDeep(val: unknown): unknown {
+async function sanitizeUnknownStringsDeep(val: unknown): Promise<unknown> {
   if (typeof val === 'string') {
     if (/<[a-z][\s\S]*>/i.test(val)) {
-      return sanitizeRichTextHtml(val);
+      return await sanitizeRichTextHtml(val);
     }
     return val;
   }
   if (Array.isArray(val)) {
-    return val.map(sanitizeUnknownStringsDeep);
+    return Promise.all(val.map((item) => sanitizeUnknownStringsDeep(item)));
   }
   if (val && typeof val === 'object') {
-    const out: Record<string, unknown> = {};
-    for (const [k, v] of Object.entries(val as Record<string, unknown>)) {
-      out[k] = sanitizeUnknownStringsDeep(v);
-    }
-    return out;
+    const entries = await Promise.all(
+      Object.entries(val as Record<string, unknown>).map(async ([k, v]) => [
+        k,
+        await sanitizeUnknownStringsDeep(v),
+      ])
+    );
+    return Object.fromEntries(entries);
   }
   return val;
 }
@@ -131,7 +133,10 @@ const ALLOWED_UPLOAD_MIMES = new Set([
   'text/plain',
 ]);
 
-function buildHandbookExportText(doc: DocumentRecord, profilesMap: Record<string, { dataBn: Record<string, unknown>; dataEn: Record<string, unknown> }>): string {
+function buildHandbookExportText(
+  doc: DocumentRecord,
+  profilesMap: Record<string, { dataBn: Record<string, unknown>; dataEn: Record<string, unknown> }>
+): string {
   const lines: string[] = [
     '========================================================================',
     'মাইজভাণ্ডার আহ্‌মদিয়া এমদাদীয়া মাদ্রাসা | Maizbhandar Ahmadia Emdadia Madrasah',
@@ -205,9 +210,10 @@ export function createApiRouter() {
   const router = express.Router();
   const publicResultSearchHits = new Map<string, { count: number; resetAt: number }>();
 
-  router.use((req, _res, next) => {
+  router.use(async (req, _res, next) => {
     if (req.body && typeof req.body === 'object') {
       req.body = stripDangerousKeys(req.body);
+      req.body = await sanitizeUnknownStringsDeep(req.body);
     }
     next();
   });
@@ -444,7 +450,7 @@ export function createApiRouter() {
       targetId: userId,
       details: `Student registration submitted for ${emailLower} (status: pending approval)`,
     });
-
+    
     const setCookie = signupRes.headers.getSetCookie?.() ?? [];
     if (setCookie.length > 0) {
       res.setHeader('Set-Cookie', setCookie);
@@ -1097,7 +1103,7 @@ export function createApiRouter() {
       res.status(404).json({ error: 'Site settings not initialized.' });
       return;
     }
-    const patch = sanitizeUnknownStringsDeep(req.body) as Partial<SiteSettings>;
+    const patch = (await sanitizeUnknownStringsDeep(req.body)) as Partial<SiteSettings>;
     delete (patch as { id?: string }).id;
     const updated: SiteSettings = {
       ...existing,
@@ -1350,13 +1356,15 @@ export function createApiRouter() {
 
     const now = new Date().toISOString();
     const pageId = `page-${Date.now()}-${crypto.randomBytes(2).toString('hex')}`;
-    const sections = parsed.data.sections.map((s, i) => ({
-      ...s,
-      pageId,
-      order: i + 1,
-      content: sanitizeUnknownStringsDeep(s.content) as SectionData['content'],
-      updatedAt: now,
-    }));
+    const sections = await Promise.all(
+      parsed.data.sections.map(async (s, i) => ({
+        ...s,
+        pageId,
+        order: i + 1,
+        content: (await sanitizeUnknownStringsDeep(s.content)) as SectionData['content'],
+        updatedAt: now,
+      }))
+    );
 
     const newPage: CmsPage = {
       id: pageId,
@@ -1430,13 +1438,15 @@ export function createApiRouter() {
     });
 
     const nextSections = parsed.data.sections
-      ? parsed.data.sections.map((s, idx) => ({
-          ...s,
-          pageId: existing.id,
-          order: idx + 1,
-          content: sanitizeUnknownStringsDeep(s.content) as SectionData['content'],
-          updatedAt: now,
-        }))
+      ? await Promise.all(
+          parsed.data.sections.map(async (s, idx) => ({
+            ...s,
+            pageId: existing.id,
+            order: idx + 1,
+            content: (await sanitizeUnknownStringsDeep(s.content)) as SectionData['content'],
+            updatedAt: now,
+          }))
+        )
       : existing.sections;
 
     const updated = await dbCols.pages.updateById(existing.id, {
@@ -1607,7 +1617,7 @@ export function createApiRouter() {
       createdBy: req.authUser!.userId,
       createdByName: req.authUser!.name,
     });
-    const cleanBody = sanitizeUnknownStringsDeep(req.body) as Partial<typeof existing>;
+    const cleanBody = (await sanitizeUnknownStringsDeep(req.body)) as Partial<typeof existing>;
     const updated = {
       ...existing,
       ...cleanBody,
@@ -1927,7 +1937,7 @@ export function createApiRouter() {
     res.json({ ok: true });
   });
 
-  adminRouter.post('/programs', requirePermission('cms:institutional'), async (req, res) => {
+  adminRouter.post('/programs', requirePermission('cms:institutional'), async (req: AuthenticatedRequest, res) => {
     const p = req.body as Record<string, unknown>;
     const count = await dbCols.programs.count();
     const created = {
@@ -2027,7 +2037,7 @@ export function createApiRouter() {
       finalUrl = `/api/files/${fileId}`;
       provider = 'mongodb-binary';
     }
-
+    
     const asset: MediaAsset = {
       id: `med-${Date.now()}-${crypto.randomBytes(2).toString('hex')}`,
       title: {
@@ -2443,7 +2453,7 @@ export function createApiRouter() {
     }
 
     const finalRole = parsed.data.role || targetRole;
-    if ((finalRole === 'principal') && req.authUser!.role !== 'super_admin') {
+    if (finalRole === 'principal' && req.authUser!.role !== 'super_admin') {
       res.status(403).json({ error: 'Only Super Admin may assign Principal role.' });
       return;
     }
@@ -2451,7 +2461,10 @@ export function createApiRouter() {
     let linkedEntityId = parsed.data.linkedEntityId || (target.linkedEntityId ? String(target.linkedEntityId) : undefined);
 
     if (finalRole === 'student' && parsed.data.createStudentRecord && !linkedEntityId) {
-      const targetClassId = parsed.data.enrollClassId || (target.registrationMeta as Record<string, unknown> | undefined)?.classId as string | undefined || 'cls-ebt5';
+      const targetClassId =
+        parsed.data.enrollClassId ||
+        ((target.registrationMeta as Record<string, unknown> | undefined)?.classId as string | undefined) ||
+        'cls-ebt5';
       const cls = await dbCols.classes.findOne({ id: targetClassId });
       const sec = await dbCols.sections.findOne({ classId: targetClassId });
       const activeSess = (await dbCols.academicSessions.findOne({ isActive: true }))?.id || 'sess-2026';
@@ -4016,3 +4029,4 @@ export function registerSeoRoutes(app: express.Application, basePath = '') {
     res.type('application/xml').send(xml);
   });
 }
+

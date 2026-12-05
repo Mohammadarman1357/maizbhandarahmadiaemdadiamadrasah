@@ -1,6 +1,5 @@
 import crypto from 'crypto';
 import type { NextFunction, Request, Response } from 'express';
-import sanitizeHtml from 'sanitize-html';
 import { betterAuth } from 'better-auth';
 import { mongodbAdapter } from '@better-auth/mongo-adapter';
 import { memoryAdapter } from 'better-auth/adapters/memory';
@@ -498,8 +497,13 @@ export function stripDangerousKeys(input: unknown): unknown {
   return input;
 }
 
-export function sanitizeRichTextHtml(html: string): string {
-  return sanitizeHtml(html, {
+export async function sanitizeRichTextHtml(html: string): Promise<string> {
+  if (!html) return '';
+  const mod = await import('sanitize-html');
+  const sanitize = (mod as unknown as { default?: typeof import('sanitize-html') }).default ??
+    (mod as unknown as typeof import('sanitize-html'));
+
+  return sanitize(html, {
     allowedTags: [
       'p',
       'br',

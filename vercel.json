@@ -10,7 +10,7 @@
     },
     {
       "source": "/api/:__vercel_dispatch*",
-      "destination": "/api/express"
+      "destination": "/api/express?__vercel_dispatch=:__vercel_dispatch*"
     },
     {
       "source": "/robots.txt",
